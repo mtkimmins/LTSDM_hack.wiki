@@ -13,6 +13,6 @@
 * [Audio Format](https://github.com/mtkimmins/LTSDM_hack/wiki/Audio-Format)
 
 ### **Project Management**
-* **[Developer Log](https://github.com/mtkimmins/LTSDM_hack/wiki/Developer-Log)**
+* [Developer Log](https://github.com/mtkimmins/LTSDM_hack/wiki/Developer-Log)
 * [Project Roadmap](https://github.com/mtkimmins/LTSDM_hack/wiki/Project-Roadmap)
 * [Test Queries & Experiments](https://github.com/mtkimmins/LTSDM_hack/wiki/Test-Queries-&-Experiments)
