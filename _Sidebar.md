@@ -4,7 +4,6 @@
 ### **User Guide (For Parents)**
 * [How it Works (Simple Version)](https://github.com/mtkimmins/LTSDM_hack/wiki/How-it-Works-(Simple-Version))
 * [Getting Started Guide](https://github.com/mtkimmins/LTSDM_hack/wiki/Getting-Started-Guide)
-* [FAQ](https://github.com/mtkimmins/LTSDM_hack/wiki/FAQ)
 
 ### **Developer Docs (For Makers)**
 * [Hardware & Tools](https://github.com/mtkimmins/LTSDM_hack/wiki/Hardware-&-Tools)
