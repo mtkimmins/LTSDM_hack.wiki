@@ -206,3 +206,8 @@ Next steps moving forward would be to:
 * Make a way in PureBIN to pause the process and make a decision for 3:2 or 3:1:1 conflicts. For 3:2 conflicts, I would like to diff against separate cartridge stories to hopefully see if these conflicts land in constant sections (that would be an easy fix). If they land in the unique section, then I am kinda out of luck right now.
 * I think it would be helpful to synthesize a visual image of what the data of the chip roughly looks like with its various regions.
 * I also think it would be valuable to make a visual flowchart explaining what the process is for data refinement.
+
+# 4 November 2025
+I made the PureBIN code to purify the noisy bins, but perhaps its not necessary if I just copy the data over...
+I want to look into the idea of copying the data from the chip instead of directly running the chip. Perhaps this is what is causing such noise in the data.
+In consulting with GainSec, he has identified a program that was likely used to make these cartridge data files. After the mapping of the binary file (which was kindly done by /u _phenakist_), I will look further into the program suggested by GainSec. Hoping this will elucidate structure and construction process.
