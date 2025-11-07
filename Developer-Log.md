@@ -224,4 +224,6 @@ Address (Offset) | Data (Example) | Description & Function
 0x08 - 0x0B | 3A 24 00 00 | Constant Offset 2 (Constant). A 32-bit, little-endian pointer to address 0x0000243A (9274).
 0x0C - 0x0F | E8 4E 00 00 | Constant Offset 3 (Constant). A 32-bit, little-endian pointer to address 0x00004EE8 (20200).
 0x10 - ... | [Variable] | Main Offset Table (Variable Length). This is the list of 32-bit, little-endian pointers to the actual data "events" (audio, light commands, etc.). Its length is determined by the Table Entry Count from 0x02.
-[Table End] | CA 23 00 00 | Table Terminator / Next Offset (Constant). In all four samples, the 4 bytes immediately after the variable-length table are CA 23 00 00. This is a 32-bit, little-endian value of 0x000023CA (9162). This is a crucial structural marker that likely points to the next block of data.
+[Table End] | CA 23 00 00 | Table Terminator / Next Offset (Constant). In all four samples, the 4 bytes immediately after the variable-length table are CA 23 00 00. This is a 32-bit, little-endian value of 0x000023CA (9162). This is a crucial structural marker that likely points to the next block of data.  
+
+Looks like the next step is to follow the pointers... I will take a gold-standard .bin and break down the unique area. It seems that the header does indeed identify the address of the unique zone (0x4EE8).
