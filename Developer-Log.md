@@ -211,3 +211,6 @@ Next steps moving forward would be to:
 I made the PureBIN code to purify the noisy bins, but perhaps its not necessary if I just copy the data over...
 I want to look into the idea of copying the data from the chip instead of directly running the chip. Perhaps this is what is causing such noise in the data.
 In consulting with GainSec, he has identified a program that was likely used to make these cartridge data files. After the mapping of the binary file (which was kindly done by /u _phenakist_), I will look further into the program suggested by GainSec. Hoping this will elucidate structure and construction process.
+
+# 6 November 2025
+I figured out how to compare segments of binary in IMHex. With this technique, I have verified Phenakist's discovery that the last 8556 bytes of data prior to the FF filler is indeed the same between .bins. I have taken several screenshots of hexadecimal addresses that correlate to the delineation of these segment boundaries they describe in their discussion post. The screenshots are uploaded under Images/BinaryDiffs/GoldStandardComparisons.
