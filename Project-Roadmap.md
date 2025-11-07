@@ -8,5 +8,5 @@
 # CURRENT FOCUS
 - My focus is to isolate similarities between chip dumps and create a template for my own data
   1) **start with making gold standard bins**
-  2) compare gold standard (GS) bins
-  3) pad and diff ending of all GS bins
+  2) **compare gold standard (GS) bins**
+  3) Stratify regions of code
