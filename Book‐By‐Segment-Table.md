@@ -14,7 +14,9 @@
 
 ### Conclusions
 #### Pointers by Currently Identified Segments
-If Segment 1 is a pointer table like suggested by Gemini (in the format of quad-byte addresses in reverse order), I should have pointers in segment 1 of:   * [E8 4E 00 00] (checks out)
+If Segment 1 is a pointer table like suggested by Gemini (in the format of quad-byte addresses in reverse order), I should have pointers in segment 1 of:
+
+* [E8 4E 00 00] (checks out)
 * [66 CB 03 00] (almost)
 * [D2 EC 03 00] (doesnt go that high)
 * [80 FF 0F 00]
