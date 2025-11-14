@@ -57,6 +57,12 @@ As per Gemini's suggestion, there should be separate segments at the following a
 
 I would also analyze 0x60100 as the address-converted segment of the unique portion of the ID (segment 6).
 
+### Proposed Tests
+* Double check _phenakist_'s address analysis for segment 4. 
+* Analyze all Table pointers before- and after- bytes. Compare to other relative regions.
+* check segment 6 address.
+* Save certain segments and import them into Audacity as raw binary. See if anything plays.
+
 # Pokey Little Puppy
 
 # Tawny Scrawny Lion
