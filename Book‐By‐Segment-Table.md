@@ -55,7 +55,8 @@ As per Gemini's suggestion, there should be separate segments at the following a
 |[0x3E9FC]|||||This is the last unique pointer. It ends before segment 5 begins, so that is reassuring.|
 |[0x23CA]|||||This is conserved. I have doubts that its an address based on the first "pointer" being likely a signature.|
 
-I would also analyze 0x60100 as the address-converted segment of the unique portion of the ID (segment 6).
+I would also analyze 0x60100 as the address-converted segment of the unique portion of the ID (segment 6).  
+The pointers in the table seem to only ascend, and stop before segment 5 (most contained in the unique segment 4). It may be logical to deduce that these are indeed specific addresses instead of any specified lengths.
 
 ### Proposed Tests
 * Double check _phenakist_'s address analysis for segment 4. 
