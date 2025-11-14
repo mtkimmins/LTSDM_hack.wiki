@@ -12,4 +12,18 @@
 |7|0xFFF90|0xFFFFF|FF rpt...|Final padding of blank "FF" data|
 
 ### Conclusions
-If Segment 1 is a pointer table like suggested by Gemini (in the format of tri-byte addresses in reverse order), I should have tri-byte pointers in segment 1 of [E8, 4E, 00, 00], [66 CB 03], [D2, EC, 03], 
+If Segment 1 is a pointer table like suggested by Gemini (in the format of quad-byte addresses in reverse order), I should have pointers in segment 1 of * [E8 4E 00 00] 
+* [66 CB 03 00] 
+* [D2 EC 03 00] 
+* [80 FF 0F 00] 
+* [90 FF 0F 00]
+As per Gemini's suggestion, there should be separate segments at the following addresses:
+|Proposed pointer address|Conserved in Pointer Table?|Points to conserved region?|String of bytes prior (of any interest)|String of bytes starting|Notes|
+|:-:|:-:|:-:|:-:|:-:|:-:|
+|[0x0C001A]|some|--|--|--|This may be a cartridge signature and event #|
+|[0x6C]|conserved|--|--|--|???|
+|[0x243A]|unique|conserved seg2|--|--|???|
+|[0x4EE8]|conserved|unique seg3|--|--|Points to the start of Segment 3's unique region|
+|[0xD876]|unique|unique seg3|00 08 80 F9 81 F9 08 80 E5 81 E5 08 80 D1 81 D1 08 80 BD 81 BD 08 80 A9 81 A9 08 80 95 81 95 08 80 81 81 81 08 80 6D 81 6D 08 80 59 81 59 08 80 45 81 45 08 80 30 81 30 08 80 1C 81 1C 0C 80 08 81 08 F1 00 00|02 1E 00 00 80 3E 9E 08 12 E1 C5 85 0A 5A 45 BD 6E 6B 07 7A 53 88 B6 D7 C7 92 3C 82 32 25 20 4D...|Prior bytes seem to repeat in 08 80 couples with 3 bytes in between. Some such "between" sequences repeat byte 1 and 3.|
+|[0xF70A]
+|[0x15332]|||||the "01 of 32 53 01 is conserved among many cartridges, but not all (YES in: BSLSBS, Elephant, Puppy; NO in: Lion)|
