@@ -1,6 +1,6 @@
 *For information on segmentation of binary book data, see [File Structure Analysis](https://github.com/mtkimmins/LTSDM_hack/wiki/File-Structure-Analysis).*
 # Big Shark Little Shark Baby Shark
-## Pointer Table. All addresses are reported in hexadecimal.
+### Table 1. Proposed Pointer Table; All addresses are reported in hexadecimal.
 |Segment|Starting Address|Ending Address (inclusive)|Binary|Notes|
 |:-:|:-:|:-:|:-:|
 |1|0x0|0x6F|1A 00 0C 00 6C 00 00 00 3A 24 00 00 [E8 4E 00 00]() 76 D8 00 00 0A F7 00 00 32 53 01 00 14 B0 01 00 36 FA 01 00 12 46 02 00 B6 7C 02 00 0A B4 02 00 D8 E0 02 00 AE 51 03 00 14 95 03 00 6A CB 03 00 B0 CC 03 00 4E D0 03 00 3C D4 03 00 2A D8 03 00 50 DB 03 00 26 DE 03 00 84 E0 03 00 32 E3 03 00 F0 E4 03 00 66 E8 03 00 FC E9 03 00 CA 23 00 00|
@@ -17,6 +17,7 @@ If Segment 1 is a pointer table like suggested by Gemini (in the format of quad-
 * [D2 EC 03 00] 
 * [80 FF 0F 00] 
 * [90 FF 0F 00]
+
 As per Gemini's suggestion, there should be separate segments at the following addresses:
 |Proposed pointer address|Conserved in Pointer Table?|Points to conserved region?|String of bytes prior (of any interest)|String of bytes starting|Notes|
 |:-:|:-:|:-:|:-:|:-:|:-:|
