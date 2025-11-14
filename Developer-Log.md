@@ -262,3 +262,6 @@ Here is an unverified suggestion from Gemini correlating the events with the .bi
 >0x01EE44 (Start of Event 3) - 0x0194CE (Start of Event 2) = 0x59D6 bytes (23,000 bytes)
 >Analyze the "Light" Events: Look at Event https://github.com/mtkimmins/LTSDM_hack/discussions/2. It has a size of 23,000 bytes. This is far too large >for a simple "turn on light" command. This strongly suggests that the data chunk at 0x0194CE is actually the audio file for "Light on (White)", which >is just silence, and the "light on" command is a tiny piece of data inside that chunk or at its very beginning.
 >Find the "Command" Chunks: Look for events with very small sizes. Those are your true command-and-control events (like "change light," "rotate >carousel"). The big chunks are always audio.
+
+### **Update**:
+Gemini has incorrectly identified "section 3" pointer table (segment 1) I had fed it as Big Shark Little Shark Baby Shark (it was actually Saggy Baggy Elephant). This casts some doubt onto the nature of segment 1. I will manually follow the "pointers" to validate Gemini's general theory.
