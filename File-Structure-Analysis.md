@@ -14,7 +14,7 @@ u/Phenakist has delineated the general regions of the flash chip as follows:
 They also mentioned that there seems to be 12 segments of "chapters" which correlates with the carousel's 12 windows.
 Table 1. Hexadecimal addresses of data region boundaries in a p25d80sh chip. Start and End of addresses are inclusive. "xx" is not a byte type, but a placeholder for custom data unique to each cartridge.
 
-See [cartridge-based-segmentation](https://github.com/mtkimmins/LTSDM_hack/wiki/Book%E2%80%90By%E2%80%90Segment-Table)
+See [cartridge-based-segmentation](https://github.com/mtkimmins/LTSDM_hack/wiki/Book%E2%80%90By%E2%80%90Segment-Tables)
 Running the data of segment 1 of several cartridges through Gemini, it suggests that it could be a pointer table with the following procedural attributes in order:
 [1A 00] = LTSDM cartridge signature (common across all cartridges)  
 [xx 00| = ?events in cartridge
