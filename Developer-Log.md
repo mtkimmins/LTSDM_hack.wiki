@@ -265,3 +265,6 @@ Here is an unverified suggestion from Gemini correlating the events with the .bi
 
 ### **Update**:
 Gemini has incorrectly identified "section 3" pointer table (segment 1) I had fed it as Big Shark Little Shark Baby Shark (it was actually Saggy Baggy Elephant). This casts some doubt onto the nature of segment 1. I will manually follow the "pointers" to validate Gemini's general theory.
+
+# 14 November 2025
+Upon looking at several segment 6's from many different cartridges, it seems that the variation between cartridges may be variations between "series" of books, as the original 3 cartridges that come with the projector share the exact segment 6 region without any variation.
