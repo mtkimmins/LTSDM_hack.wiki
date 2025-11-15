@@ -28,10 +28,10 @@ As per Gemini's suggestion, there should be separate segments at the following a
 |:-:|:-:|:-:|:-:|:-:|:-:|
 |[0x0C001A]|some|--|--|--|This may be a cartridge signature and event #|
 |[0x6C]|conserved|--|--|--|???|
-|[0x243A]|unique|conserved seg2|--|--|???|
+|[0x243A]|conserved|conserved seg2|--|--|???|
 |[0x4EE8]|conserved|unique seg3|--|--|Points to the start of Segment 3's unique region|
-|[0xD876]|unique|unique seg3|00 08 80 F9 81 F9 08 80 E5 81 E5 08 80 D1 81 D1 08 80 BD 81 BD 08 80 A9 81 A9 08 80 95 81 95 08 80 81 81 81 08 80 6D 81 6D 08 80 59 81 59 08 80 45 81 45 08 80 30 81 30 08 80 1C 81 1C 0C 80 08 81 08 F1 00 00|02 1E 00 00 80 3E 9E 08 12 E1 C5 85 0A 5A 45 BD 6E 6B 07 7A 53 88 B6 D7 C7 92 3C 82 32 25 20 4D...|Prior bytes seem to repeat in 08 80 couples with 3 bytes in between. Some such "between" sequences repeat byte 1 and 3.|
-|[0xF70A]
+|[0xD876]|unique seg1|unique seg3|00 08 80 F9 81 F9 08 80 E5 81 E5 08 80 D1 81 D1 08 80 BD 81 BD 08 80 A9 81 A9 08 80 95 81 95 08 80 81 81 81 08 80 6D 81 6D 08 80 59 81 59 08 80 45 81 45 08 80 30 81 30 08 80 1C 81 1C 0C 80 08 81 08 F1 00 00|02 1E 00 00 80 3E 9E 08 12 E1 C5 85 0A 5A 45 BD 6E 6B 07 7A 53 88 B6 D7 C7 92 3C 82 32 25 20 4D...|Prior bytes seem to repeat in 08 80 couples with 3 bytes in between. Some such "between" sequences repeat byte 1 and 3.|
+|[0xF70A]|unique seg1|unique seg3|00 AB 3B CB 13 36 34 95 DD C9 8C 14 05 D8 64 06 E7 00 8C AF 38 42 A6 88 0F AA A1 1F 01 12 09 1E 1A 81 99 9F 8E C2 E9 F4 C8 70 B5 70 65 FA 40 34 24 B5 A9 35 3B 0A 32 87 B6 F0 1D D5 AD AD 08 3A 26 3B 90 06 2B 10 0B 84 05 55 E9 FB 9F 35 41 B0 1F C6 57 06 56 1C E9 6A A4 B6 98 6F 96 35 F3 9E 7B 80 04 FB 71 C0 70 F1 4C FF BB FF FF 04 F0 00 08 80 30 82 30 08 80 61 82 61 08 80 92 82 92 08 80 C3 82 C3 08 80 F4 82 F4 08 80 FF 82 FF 08 81 04 82 FA 08 81 16 82 E8 08 81 29 82 D5 08 81 3B 82 C3 08 81 4E 82 B0 08 81 61 82 9D 08 81 73 82 8B 08 81 86 82 78 08 81 98 82 66 08 81 AB 82 53 08 81 BE 82 40 08 81 D0 82 2E 08 81 E3 82 1B 08 81 F5 82 09 08 81 FF 82 00 08 80 E8 81 E8 08 80 BF 81 BF 08 80 97 81 97 08 80 6F 81 6F 08 80 47 81 47 08 80 1E 81 1E 04 F1 00 00|F2 5A 00 00 80 3E 9C 08 35 65 01 99 76 06 62 CF 7E E5 2F E4 EA 35 FE 50 FF 14 C6 62 47 4A 2B 22 8E 27 F8 81 0E 94 03 4C A3 99 21 54 FF 61 9C 08 7E 65 A8 18 AA 32 30 AA 64 6A 7D C5 84 2A 2D AD 4D 4B C6 BC A8 1D D8 03 46 57 22 D3 6D 2A 2B 33 8C CA D5 B2 17 2B 9C 08 6B 09 D0 0B 56 61 8D 96 5E AD 8F A6 9B 86 A9 A1 A5 AF D5 50 9E 0C 13 0A 52 40 12 8B 83 1F 9A 0D 03 AD A7 3C FE 17 9E 08 6B 69 19 3D D4 0B 5E 25 E7 2B AC 81 C3 BD 65 24 73 AB CE 36 26 10 A9 B5 6F E7 B9 06 82 2E 2D DC 24 A8 CC 5A FF BA 1F 08 3C 01 14 7F F5 61 12 52 96 00...|Before this pointer, it seems that there is another table of 08 80 dividing tri-byte tables.|
 |[0x15332]|||||the "01 of 32 53 01 is conserved among many cartridges, but not all (YES in: BSLSBS, Elephant, Puppy; NO in: Lion)|
 |[0x1B014]||||||
 |[0x1FA36]||||||
@@ -57,12 +57,15 @@ As per Gemini's suggestion, there should be separate segments at the following a
 
 I would also analyze 0x60100 as the address-converted segment of the unique portion of the ID (segment 6).  
 The pointers in the table seem to only ascend, and stop before segment 5 (most contained in the unique segment 4). It may be logical to deduce that these are indeed specific addresses instead of any specified lengths.
+#### Pointer Count in Segment 1
+It seems that there is space for just 23 unique pointers per cartridge.
 
 ### Proposed Tests
 * Double check _phenakist_'s address analysis for segment 4. 
 * Analyze all Table pointers before- and after- bytes. Compare to other relative regions.
 * check segment 6 address.
 * Save certain segments and import them into Audacity as raw binary. See if anything plays.
+* Check if any pointers are actually "n-bytes,"  signifying a length of a binary chapter to read, etc.
 
 # Pokey Little Puppy
 
