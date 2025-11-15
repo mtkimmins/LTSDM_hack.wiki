@@ -68,7 +68,48 @@ It seems that there is space for just 23 unique pointers per cartridge.
 * Check if any pointers are actually "n-bytes,"  signifying a length of a binary chapter to read, etc.
 
 # Pokey Little Puppy
+|Segment #|Start Address|End Address (inclusive)|Note|
+|:-:|:-:|:-:|:-:|
+1|0x0|0x6F|?pointer table|
+2|0x70|0x4EE7|conserved region|
+3|0x4EE8|0x769C0|unique region - the ending has that hash table of 08 80 again... but with different digits|
+4|0x769C1|0x78B2B|Conservative terminal|
+5|0x78B2C|0xFFF7F|FF...|
+6|0xFFF80|0xFFF8F|conserved except for ... wait... the original 3 books match exactly... is it a series stamp?|
+7|0xFFF90|0xFFFFF|FF...|
 
 # Tawny Scrawny Lion
+|Segment #|Start Address|End Address (inclusive)|Note|
+|:-:|:-:|:-:|:-:|
+1|0x0|0x6F|?pointer table|
+2|0x70|0x4EE7|conserved region|
+3|0x4EE8|0x73AB9|unique region|
+4|0x73ABA|0x75C25|Conservative terminal|
+5|0x75C26|0xFFF7F|FF...|
+6|0xFFF80|0xFFF8F|conserved except for 00 01 06|
+7|0xFFF90|0xFFFFF|FF...|
 
 # Saggy Baggy Elephant
+|Segment #|Start Address|End Address (inclusive)|Note|
+|:-:|:-:|:-:|:-:|
+1|0x0|0x6F|?pointer table|
+2|0x70|0x4EE7|conserved region|
+3|0x4EE8|0x67EC7|unique region - the end is also some sort of table again...|
+4|0x67EC8|0x6A033|Conservative terminal|
+5|0x6A034|0xFFF7F|FF...|
+6|0xFFF80|0xFFF8F|conserved except for... the 3 original books match exactly = series stamp?|
+7|0xFFF90|0xFFFFF|FF...|
+
+Possible unique pointers from seg1 table
+* [0155BA]
+[0194CE]
+[01EE44]
+[025548]
+[028FE2]
+[0302C6]
+[037358]
+[040192]
+[049E5E]
+[04EF24]
+[055FBA]
+[067ECC]
