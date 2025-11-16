@@ -8,7 +8,7 @@
 |3|0x4EE8|0x3CB65|Unique region|
 |4|0x3CB66|0x3ECD1|Conservative terminal data|
 |5|0x3ECD2|0xFFF7F|Blank "FF" data|
-|6|0xFFF80|0xFFF8F|Id code?|
+|6|0xFFF80|0xFFF8F|?Id code|
 |7|0xFFF90|0xFFFFF|Final padding of blank "FF" data|
 
 # Pokey Little Puppy
@@ -19,7 +19,7 @@
 3|0x4EE8|0x769C0|Unique region|
 4|0x769C1|0x78B2B|Conservative terminal|
 5|0x78B2C|0xFFF7F|FF...|
-6|0xFFF80|0xFFF8F|conserved except for ... wait... the original 3 books match exactly... is it a series stamp?|
+6|0xFFF80|0xFFF8F|?ID code|
 7|0xFFF90|0xFFFFF|FF...|
 
 # Tawny Scrawny Lion
@@ -30,7 +30,7 @@
 3|0x4EE8|0x73AB9|Unique region|
 4|0x73ABA|0x75C25|Conservative terminal|
 5|0x75C26|0xFFF7F|FF...|
-6|0xFFF80|0xFFF8F|conserved id line|
+6|0xFFF80|0xFFF8F|?ID code|
 7|0xFFF90|0xFFFFF|FF...|
 
 # Saggy Baggy Elephant
