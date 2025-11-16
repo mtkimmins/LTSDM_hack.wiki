@@ -3,6 +3,7 @@
 *Segment 3 = 0x4EE8-0x3CB65*
 
 |Pointer Address(Hexadecimal)|Pointer Status (Unique/Conserved)|Region Segment Location (Segment)|Raw Data|
+|:-:|:-:|:-:|:-:|
 |0x4EE8|conserved|3|
 |0xD876|unique|3|
 |0xF70A|unique|3|
