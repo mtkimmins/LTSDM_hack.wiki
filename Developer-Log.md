@@ -268,3 +268,7 @@ Gemini has incorrectly identified "section 3" pointer table (segment 1) I had fe
 
 # 14 November 2025
 Upon looking at several segment 6's from many different cartridges, it seems that the variation between cartridges may be variations between "series" of books, as the original 3 cartridges that come with the projector share the exact segment 6 region without any variation.
+
+# 15 November 2025
+Tomorrow, I will look at other series of books to collect evidence for my “series string” hypothesis from yesterday.  
+I will also attempt to isolate a sound file and run it through audacity and an ADPCM decoder. I dunno how fruitful the latter will be.
