@@ -1,6 +1,7 @@
 # Pointers Per Segment 1 Tables Per Cartridge
 ## Big Shark Little Shark Baby Shark (BSLSBS)
 *Segment 3 = 0x4EE8-0x3CB65*
+
 |Pointer Address(Hexadecimal)|Pointer Status (Unique/Conserved)|Region Segment Location (Segment)|Raw Data|
 |0x4EE8|conserved|3|
 |0xD876|unique|3|
