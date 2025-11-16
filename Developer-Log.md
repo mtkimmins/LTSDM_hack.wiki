@@ -272,3 +272,6 @@ Upon looking at several segment 6's from many different cartridges, it seems tha
 # 15 November 2025
 Tomorrow, I will look at other series of books to collect evidence for my “series string” hypothesis from yesterday.  
 I will also attempt to isolate a sound file and run it through audacity and an ADPCM decoder. I dunno how fruitful the latter will be.
+
+# 16 November 2025
+In comparing Segment 6 between serial book dumps, it appears that this segment is the same in between **Series** of books (ie: Elephant, Puppy, Lion).
