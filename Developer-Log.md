@@ -274,4 +274,6 @@ Tomorrow, I will look at other series of books to collect evidence for my “ser
 I will also attempt to isolate a sound file and run it through audacity and an ADPCM decoder. I dunno how fruitful the latter will be.
 
 # 16 November 2025
-In comparing Segment 6 between serial book dumps, it appears that this segment is the same in between **Series** of books (ie: Elephant, Puppy, Lion).
+In comparing Segment 6 between serial book dumps, it appears that this segment is the same in between **Series** of books (ie: Elephant, Puppy, Lion).  
+In Audacity (default endianness, mono, 0 offset, 100% import, 8000hz), running the regions in segment 3 that the pointers reference seem to produce only static sound except for when imported as NMS ADPCM (sounds like popcorn), and GSM 6.10 (sounds like a robot blaring tones).  
+In consulting with GainSec a few months ago, it seems like the main projector chip is a GPCE3400A, which identification may help in discovering how to decompress these regions in segment 3. It seems like each region has an initial compressed audio area followed by a decompression key (possibly).
