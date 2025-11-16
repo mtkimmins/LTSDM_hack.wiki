@@ -1,6 +1,5 @@
-# Big Shark Little Shark Baby Shark
 *All addresses are reported in hexadecimal.*
-
+# Big Shark Little Shark Baby Shark
 |Segment|Starting Address|Ending Address (inclusive)|Notes|
 |:-:|:-:|:-:|:-:|
 |1|0x0|0x6F|Pointer Table|
