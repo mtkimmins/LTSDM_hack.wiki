@@ -17,8 +17,9 @@ Table 1. Hexadecimal addresses of data region boundaries in a p25d80sh chip. Sta
 
 ![File Structure Diagram](https://github.com/mtkimmins/LTSDM_hack/blob/main/Images/file%20structure%20map.PNG)
 
+
 # Segments
-**Table 1. Stratification of cartridge data by segment. Addresses are reported in hexadecimal.**
+**Table 1. General stratification of cartridge data by segment. Addresses are reported in hexadecimal.**
 |Arbitrary Designation|Address Start|Address End (inclusive)|Description|
 |:-:|:-:|:-:|:-:|
 |Segment 1|0x0|0x6F|This is a highly variable region with a few conserved markers. This is always the initial pattern to these cartridges. The pattern suggests that there are 4-byte addresses repeated here. In conversing with Gemini, it seems that these may make up a pointer-table.|
@@ -29,11 +30,17 @@ Table 1. Hexadecimal addresses of data region boundaries in a p25d80sh chip. Sta
 |Segment 6|0xFFF80|0xFFF8F|This is the last line of data unique to each book "series" (ie: Puppy, Elephant, and Lion).|
 |Segment 7|0xFFF90|0xFFFFF|This is the last segment. It is simply empty space.|
 
+### Cartridge Segment Specifications
+[A list of cartridge-specific segment specifications](https://github.com/mtkimmins/LTSDM_hack/wiki/Cartridges-by-Segment)
+
+
 # Regions
 [Inter-Cartridge Region Comparisons](https://github.com/mtkimmins/LTSDM_hack/wiki/Inter%E2%80%90Cartridge-Region-Comparisons)
-[Table of Region References by Cartridge](https://github.com/mtkimmins/LTSDM_hack/wiki/Pointer-Region-Tables)
+[Table of Region References by Cartridge](https://github.com/mtkimmins/LTSDM_hack/wiki/Regions-by-Segment-1-Pointers)
+
 ### Segment 4 and Region 13 Reconciliation
 Phenakist notes that 8556 bytes prior to Segment 5 is conserved among all books. However, the pointer table in Segment 1 suggests that Region 13 starts 8600 bytes prior to Segment 5. This 4-byte difference seems to be possibly deviant between books.
+
 
 # Anatomy of a Blank Cartridge
 [Blank Cartridge Data Template]()
