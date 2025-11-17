@@ -2,8 +2,8 @@
 ## Big Shark Little Shark Baby Shark (BSLSBS)
 *Segment 3 = 0x4EE8-0x3CB65*
 
-|Pointer Address (Hexadecimal)|Pointer Status (Unique/Conserved)|Region Segment Location (Segment)|
-|:-:|:-:|:-:|
+|Pointer Address (Hexadecimal)|Pointer Status (Unique/Conserved)|Region Segment Location (Segment)|Region Size (Bytes)|
+|:-:|:-:|:-:|:-:|
 |0x4EE8|conserved|3|
 |0xD876|unique|3|
 |0xF70A|unique|3|
@@ -32,7 +32,7 @@
 ## Pokey Little Puppy
 *Segment 3 = 0x4EE8-0x769C0*
 
-|Pointer Address (Hexadecimal)|Pointer Status (Unique/Conserved)|Region Segment Location (Segment)|Raw Data|
+|Pointer Address (Hexadecimal)|Pointer Status (Unique/Conserved)|Region Segment Location (Segment)|Region Size (Bytes)|
 |:-:|:-:|:-:|:-:|
 |4EE8|conserved|3|
 |15796|
