@@ -2,15 +2,15 @@
 * [Welcome to the Wiki](https://github.com/mtkimmins/LTSDM_hack/wiki)
 
 ### **User Guide (For Parents)**
-* [How it Works (Simple Version)](https://github.com/mtkimmins/LTSDM_hack/wiki/How-it-Works-(Simple-Version))
+* [How it Works](https://github.com/mtkimmins/LTSDM_hack/wiki/How-it-Works-(Simple-Version))
 * [Getting Started Guide](https://github.com/mtkimmins/LTSDM_hack/wiki/Getting-Started-Guide)
 
-### **Developer Docs (For Makers)**
+### **Developer Documents (For Makers)**
 * [Hardware & Tools](https://github.com/mtkimmins/LTSDM_hack/wiki/Hardware-&-Tools)
-* [Technical Deep Dive](https://github.com/mtkimmins/LTSDM_hack/wiki/Technical-Deep-Dive)
+* [Technical Specifications](https://github.com/mtkimmins/LTSDM_hack/wiki/Technical-Specifications)
 * [File Structure Analysis](https://github.com/mtkimmins/LTSDM_hack/wiki/File-Structure-Analysis)
 
 ### **Project Management**
-* [Developer Log](https://github.com/mtkimmins/LTSDM_hack/wiki/Working-Developer-Log)
 * [Project Roadmap](https://github.com/mtkimmins/LTSDM_hack/wiki/Project-Roadmap)
+* [Developer Log](https://github.com/mtkimmins/LTSDM_hack/wiki/Working-Developer-Log)
 * [Test Queries & Experiments](https://github.com/mtkimmins/LTSDM_hack/wiki/Test-Queries-&-Experiments)
