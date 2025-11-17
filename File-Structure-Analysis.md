@@ -30,8 +30,8 @@ Table 1. Hexadecimal addresses of data region boundaries in a p25d80sh chip. Sta
 |Segment 7|0xFFF90|0xFFFFF|This is the last segment. It is simply empty space.|
 
 # Regions
-[Inter-Cartridge Region Comparisons]()
-[Table of Region References by Cartridge]()
+[Inter-Cartridge Region Comparisons](https://github.com/mtkimmins/LTSDM_hack/wiki/Inter%E2%80%90Cartridge-Region-Comparisons)
+[Table of Region References by Cartridge](https://github.com/mtkimmins/LTSDM_hack/wiki/Pointer-Region-Tables)
 ### Segment 4 and Region 13 Reconciliation
 Phenakist notes that 8556 bytes prior to Segment 5 is conserved among all books. However, the pointer table in Segment 1 suggests that Region 13 starts 8600 bytes prior to Segment 5. This 4-byte difference seems to be possibly deviant between books.
 
