@@ -43,4 +43,4 @@ Phenakist notes that 8556 bytes prior to Segment 5 is conserved among all books.
 
 
 # Anatomy of a Blank Cartridge
-[Blank Cartridge Data Template]()
+[Blank Cartridge Data Template](https://github.com/mtkimmins/LTSDM_hack/wiki/Blank-Cartridge-Data-Template)
