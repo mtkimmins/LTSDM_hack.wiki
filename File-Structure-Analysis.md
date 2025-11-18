@@ -35,7 +35,7 @@ Table 1. Hexadecimal addresses of data region boundaries in a p25d80sh chip. Sta
 
 
 # Regions
-[Inter-Cartridge Region Comparisons](https://github.com/mtkimmins/LTSDM_hack/wiki/Inter%E2%80%90Cartridge-Region-Comparisons)
+[Inter-Cartridge Region Comparisons](https://github.com/mtkimmins/LTSDM_hack/wiki/Inter%E2%80%90Cartridge-Region-Comparisons)  
 [Table of Region References by Cartridge](https://github.com/mtkimmins/LTSDM_hack/wiki/Regions-by-Segment-1-Pointers)
 
 ### Segment 4 and Region 13 Reconciliation
