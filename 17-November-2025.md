@@ -1,0 +1,1 @@
+I've uploaded the fractionated regions of "Big Shark Little Shark Baby Shark" and "The Pokey Little Puppy" in Binary/GoldAnalysis/Seg1Pointers.
