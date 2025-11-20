@@ -14,6 +14,6 @@ Welcome to the Little Tikes Story Dream Machine Hack wiki!
 * [Developer Log](https://github.com/mtkimmins/LTSDM_hack/wiki/Working-Developer-Log)
 * [Test Queries & Experiments](https://github.com/mtkimmins/LTSDM_hack/wiki/Test-Queries-&-Experiments)
 
-### **Other Supporting Applications Included**
+### **Other Supporting Applications**
 * [PureBIN](https://github.com/mtkimmins/LTSDM_hack/wiki/PureBIN)
 * [TailSnap](https://github.com/mtkimmins/LTSDM_hack/wiki/TailSnap)
