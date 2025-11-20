@@ -1,3 +1,5 @@
+[LINK TO CODEBASE](https://github.com/mtkimmins/LTSDM_hack/tree/main/PureBin)
+
 ### **Keywords**
 * Dump = a singular instance of data scraped from a particular cartridge chip.
 * Mutation = a difference in byte data between one or more dumps of the same cartridge.
