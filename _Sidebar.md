@@ -1,5 +1,3 @@
-Welcome to the Little Tikes Story Dream Machine Hack wiki!
-
 ### **Home**
 * [Welcome to the Wiki](https://github.com/mtkimmins/LTSDM_hack/wiki)
 
