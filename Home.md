@@ -1,8 +1,5 @@
 Welcome to the Little Tikes Story Dream Machine Hack wiki!
 
-### **Home**
-* [Welcome to the Wiki](https://github.com/mtkimmins/LTSDM_hack/wiki)
-
 ### **User Guide (For Parents)**
 * [How it Works](https://github.com/mtkimmins/LTSDM_hack/wiki/How-it-Works-(Simple-Version))
 * [Getting Started Guide](https://github.com/mtkimmins/LTSDM_hack/wiki/Getting-Started-Guide)
