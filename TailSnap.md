@@ -1,5 +1,7 @@
 ### **Keywords**
-Diffing = comparing two or more binary files byte-by-byte or with a more lenient algorithm.
+* Diffing = comparing two or more binary files byte-by-byte or with a more lenient algorithm.
+
+___
 
 ### **Purpose**
 Upon stratification of gold-standard .bin data into Segments, it was apparent from Phenakist's analysis that Segment 4 is conserved, but appears at different hexadecimal addresses between cartridges.
@@ -9,5 +11,5 @@ TailSnap is designed to align segments of binary that may be conserved between c
 ### **How it Works**
 *To be built*
 
-### **Future Work**
+### **Future Direction**
 *To be built*
