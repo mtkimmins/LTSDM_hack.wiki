@@ -2,6 +2,8 @@
 Dump = a singular instance of data scraped from a particular cartridge chip.
 Mutation = a difference in byte data between one or more dumps of the same cartridge.
 
+___
+
 ### **Purpose**
 It was difficult to identify significant data during initial analysis of cartridge data dumps.
 Repeated data dumps of the same cartridges revealed variance in binary, suggesting faulty data.
