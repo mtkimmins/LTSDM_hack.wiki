@@ -21,7 +21,7 @@ Table 1. Hexadecimal addresses of data region boundaries in a p25d80sh chip. Sta
 # Segments
 **Table 1. General stratification of cartridge data by segment. Addresses are reported in hexadecimal.**
 |Arbitrary Designation|Address Start|Address End (inclusive)|Size (bytes)|Description|
-|:-:|:-:|:-:|:-:|
+|:-:|:-:|:-:|:-:|:-:|
 |Segment 1|0x0|0x6F|112|This is a highly variable region with a few conserved markers. This is always the initial pattern to these cartridges. The pattern suggests that there are 4-byte addresses repeated here. In conversing with Gemini, it seems that these may make up a pointer-table. The first pointer seems to be always 0x4EE8 and the other 23 pointers are ascending and unique. In total, this will generate 12 unique regions and 12 conservative regions.|
 |Segment 2|0x70|0x4EE7|20088|This region is completely conserved (needs validation).|
 |Segment 3|0x4EE8|*variable*|*variable*|Unique data segment. The third and fourth byte may be conserved among cartridges (needs validation).|
