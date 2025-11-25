@@ -26,7 +26,7 @@ Table 1. Hexadecimal addresses of data region boundaries in a p25d80sh chip. Sta
 |Segment 2|0x70|0x4EE7|20088|This region is completely conserved (needs validation).|
 |Segment 3|0x4EE8|*variable*|*variable*|Unique data segment. The third and fourth byte may be conserved among cartridges (needs validation).|
 |Segment 4|*variable*|*Variable*|8556|This is the last significant data chunk. It is completely conserved as well, except for possibly the first four bytes (see region 13 for explanation).|
-|Segment 5|[FF...]|0xFFF7F|*variable*|This is purely empty space. It takes up a decent amount of the chip.|
+|Segment 5|*variable*|0xFFF7F|*variable*|This is purely empty space. It takes up a decent amount of the chip.|
 |Segment 6|0xFFF80|0xFFF8F|12|This is the last line of data unique to each book "series" (ie: Puppy, Elephant, and Lion).|
 |Segment 7|0xFFF90|0xFFFFF|128|This is the last segment. It is simply empty space.|
 
@@ -39,7 +39,7 @@ Table 1. Hexadecimal addresses of data region boundaries in a p25d80sh chip. Sta
 [Table of Region References by Cartridge](https://github.com/mtkimmins/LTSDM_hack/wiki/Regions-by-Segment-1-Pointers)
 
 ### Segment 4 and Region 13 Reconciliation
-Phenakist notes that 8556 bytes prior to Segment 5 is conserved among all books. However, the pointer table in Segment 1 suggests that Region 13 starts 8600 bytes prior to Segment 5. This 4-byte difference seems to be possibly deviant between books.
+Phenakist notes that 8556 bytes prior to Segment 5 is conserved among all books. However, the pointer table in Segment 1 suggests that Region 13 starts 8600 bytes prior to Segment 5. This 4-byte difference seems to be possibly deviant between books. Upon further investigation, it may seem that each region starts with a potential 4-byte address, usually ending in 00 00.
 
 
 # Anatomy of a Blank Cartridge
