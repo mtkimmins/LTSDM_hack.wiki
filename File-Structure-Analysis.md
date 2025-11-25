@@ -24,7 +24,7 @@ Table 1. Hexadecimal addresses of data region boundaries in a p25d80sh chip. Sta
 |:-:|:-:|:-:|:-:|
 |Segment 1|0x0|0x6F|This is a highly variable region with a few conserved markers. This is always the initial pattern to these cartridges. The pattern suggests that there are 4-byte addresses repeated here. In conversing with Gemini, it seems that these may make up a pointer-table. The first pointer seems to be always 0x4EE8 and the other 23 pointers are ascending and unique. In total, this will generate 12 unique regions and 12 conservative regions.|
 |Segment 2|0x70|0x4EEC|This region is completely conserved.|
-|Segment 3|0x4EE8|[FF...] minus 8557|...|Unique data segment. The third and fourth byte may be conserved among cartridges.|
+|Segment 3|0x4EE8|[FF...] minus 8557|Unique data segment. The third and fourth byte may be conserved among cartridges (needs validation).|
 |Segment 4|[FF...] minus 8556|[FF...] minus 1|This is the last significant data chunk. It is completely conserved as well, except for possibly the first four bytes (see region 13 for explanation).|
 |Segment 5|[FF...]|0xFFF7F|This is purely empty space. It takes up a decent amount of the chip.|
 |Segment 6|0xFFF80|0xFFF8F|This is the last line of data unique to each book "series" (ie: Puppy, Elephant, and Lion).|
