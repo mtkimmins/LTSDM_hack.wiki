@@ -29,3 +29,4 @@ My focus is to isolate similarities between chip dumps and create a template for
 * What is the significance of Segment 4's conservation between cartridges?
 * (Double check) In what addresses are Segment 2 conserved?
 * When does Segment 4 start? When does Region 13 start?
+* What are the sizes of each segment and region (by cartridge)?
