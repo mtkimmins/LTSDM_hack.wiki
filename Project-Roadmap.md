@@ -2,7 +2,8 @@
 # MILESTONES:
 - ~~Chip data dump~~
 - ~~Identify modifiable data~~
-- Reupload mod data
+- Create modified data
+- Reupload mod data to chip
 - Create new film
 - 3D printing a new case
 
