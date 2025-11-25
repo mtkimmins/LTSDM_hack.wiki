@@ -20,3 +20,12 @@ My focus is to isolate similarities between chip dumps and create a template for
 9) Identify pattern for light controls
 10) Identify pattern for carousel turning controls
 11) Identify pattern for on/off audio controls
+
+# Questions to be Validated
+What is the significance of the first 4 bytes of Region 13?
+What does inter-Region comparison reveal about Region structures?
+Does the first 4 bytes of each Region match its Region's size?
+What is the significance of the conserved byte three and four of Segment 3?
+What is the significance of Segment 4's conservation between cartridges?
+(Double check) In what addresses are Segment 2 conserved?
+When does Segment 4 start? When does Region 13 start?
