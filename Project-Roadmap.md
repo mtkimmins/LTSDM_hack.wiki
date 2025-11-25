@@ -1,16 +1,16 @@
 [Add infographic]
 # MILESTONES:
-- ***Chip data dump***
-- **Identify modifiable data**
+- ~~Chip data dump~~
+- ~~Identify modifiable data~~
 - Reupload mod data
 - Create new film
 - 3D printing a new case
 
 # CURRENT FOCUS
 My focus is to isolate similarities between chip dumps and create a template for my own data
-1) **start with making gold standard bins**
-2) **compare gold standard (GS) bins**
-3) **Stratify regions of code**
+1) ~~start with making gold standard bins~~
+2) ~~compare gold standard (GS) bins~~
+3) ~~Stratify regions of code~~
 4) Identify audio chunks
 5) Identify light control chunks
 6) Identify carousel turn chunks
