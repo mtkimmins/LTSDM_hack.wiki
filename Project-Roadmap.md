@@ -1,4 +1,4 @@
-[Add infographic]
+![Infographic](Images/Roadmap.png)
 # MILESTONES:
 - ~~Chip data dump~~
 - ~~Identify modifiable data~~
