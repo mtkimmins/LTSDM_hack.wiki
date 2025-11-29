@@ -5,3 +5,6 @@ I have looked briefly at the differences between regions for Big Shark, Little S
 
 As far as I understand, in Pulse-Code Modulation (PCM) audio there is a table of differences that are recorded for compression purposes. I think this is what the distal table suggests. I may have to design a tool that decodes this audio if its proprietary, as there are quite a few unique PCM methods of audio compression -- of course not compressed in the same way.
 ![ends of regions 1-3](https://github.com/mtkimmins/LTSDM_hack/blob/main/Images/BinaryDiffs/GS-Region-Analysis/region%20ends%201-3%20BSLSBS.PNG)
+
+The comparison of these distal tables between regions 1 and 3 of BSLSBS show that there indeed is a pattern. It seems that the first 4 bytes of each region are also pointers to these tables. As both lead to a table, and they supply addresses that are before its termination.
+![terminal tables region 1-3](https://github.com/mtkimmins/LTSDM_hack/blob/main/Images/BinaryDiffs/GS-Region-Analysis/region%201-3%20terminal%20alignment%20BSLSBS.PNG)
