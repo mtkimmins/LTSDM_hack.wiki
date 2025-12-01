@@ -1,2 +1,4 @@
 Finally got a copy of GeneralPlus' G+ Eventor. It is thought that this is the application used to make cartridge data. I will explore this to see if its will be useful in modifying our data.
 ![GPlusEventor](https://github.com/mtkimmins/LTSDM_hack/blob/main/Images/Gplus.PNG)
+
+I will explore what silence produces, what a sine wave produces, and then attempt to crack the ADPCM algorithm so I can translate the audio to reveal what each region holds. It looks like Eventor does not allow import of raw binary, so I will have to attack it from the inside out.
