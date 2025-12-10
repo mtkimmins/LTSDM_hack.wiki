@@ -1,5 +1,5 @@
 # Phenakist's Exploration of File Structure
-u/Phenakist has delineated the general regions of the flash chip as follows:
+u/Phenakist has delineated the general regions of the flash chip as follows (see below for Segment 4-Region 13 correction):
 >So the structure of the firmware seems to be:  
 >A) Chapter Map  
 >B) Chapter  
@@ -7,7 +7,7 @@ u/Phenakist has delineated the general regions of the flash chip as follows:
 >D) Chapter  
 >E) Transtion  
 >... (repeat for number of chapters in cassette) ...  
->F) 8556 bytes of code, common across all chip dumps  
+>F) [8552] bytes of code, common across all chip dumps  
 >G) Empty space (FF FF FF FF...)  
 >H) 16 byte chip ID and/or key (or possibly the chapter marks)  
 >I) FF's to end of file  
@@ -24,7 +24,7 @@ They also mentioned that there seems to be 12 segments of "chapters" which corre
 |Segment 1|0x0|0x6F|112|This is a highly variable region with a few conserved markers. This is always the initial pattern to these cartridges. The pattern suggests that there are 4-byte addresses repeated here. In conversing with Gemini, it seems that these may make up a pointer-table. The first pointer seems to be always 0x4EE8 and the other 23 pointers are ascending and unique. In total, this will generate 12 unique regions and 12 conservative regions.|
 |Segment 2|0x70|0x4EE7|20088|This region is completely conserved (needs validation).|
 |Segment 3|0x4EE8|*variable*|*variable*|Unique data segment. The third and fourth byte may be conserved among cartridges (needs validation).|
-|Segment 4|*variable*|*Variable*|8556|This is the last significant data chunk. It is completely conserved as well, except for possibly the first four bytes (see region 13 for explanation).|
+|Segment 4|*variable*|*Variable*|8552|This is the last significant data chunk. It is completely conserved as well, except for possibly the first four bytes (see region 13 for explanation).|
 |Segment 5|*variable*|0xFFF7F|*variable*|This is purely empty space. It takes up a decent amount of the chip.|
 |Segment 6|0xFFF80|0xFFF8F|12|This is the last line of data unique to each book "series" (ie: Puppy, Elephant, and Lion).|
 |Segment 7|0xFFF90|0xFFFFF|128|This is the last segment. It is simply empty space.|
@@ -38,8 +38,7 @@ They also mentioned that there seems to be 12 segments of "chapters" which corre
 [Table of Region References by Cartridge](https://github.com/mtkimmins/LTSDM_hack/wiki/Regions-by-Segment-1-Pointers)
 
 ### Segment 4 and Region 13 Reconciliation
-Phenakist notes that 8556 bytes prior to Segment 5 is conserved among all books. However, the pointer table in Segment 1 suggests that Region 13 starts 8600 bytes prior to Segment 5. This 4-byte difference seems to be possibly deviant between books. Upon further investigation, it may seem that each region starts with a potential 4-byte address, usually ending in 00 00.  
-[Segment 4 Region 13 Differentiation](https://github.com/mtkimmins/LTSDM_hack/wiki/Segment-4-%E2%80%90-Region-13-Analysis)
+Phenakist originally noted that 8556 bytes prior to the start of Segment 5 is conserved among all books ("Segment 4"). However, the pointer table in Segment 1 suggests that Region 13 starts 8552 bytes prior to Segment 5. This 4-byte difference seems to be possibly deviant between books. Upon further investigation, it may seem that each region starts with a potential 4-byte address, usually ending in 00 00, but not always as there is no established pattern. See [Segment 4 Region 13 Differentiation](https://github.com/mtkimmins/LTSDM_hack/wiki/Segment-4-%E2%80%90-Region-13-Analysis) for an analysis of this 4-byte area leading to the correction.
 
 
 # Anatomy of a Blank Cartridge
