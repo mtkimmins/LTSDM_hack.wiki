@@ -1,0 +1,4 @@
+Analyzed the discrepancy between the beginnings of region 13 and segment 4. It seems that there is uneven agreement between cartridges that led to the conclusion that everything 8556 bytes prior to the ending of Segment 4 are conserved. I am unsure what the significance of the 4 bytes before Region 13 are for (the discrepancy is just a shift in position of the values (04 F1) by one byte. I am assuming this is part of a table or something at the end of Region 12. To be discovered.
+
+Another region-segment discrepancy is the Segment 3 and Region 1 beginning. There is a difference between the 3rd and 4th bytes, but I must look into what it suggests further. From prior observations of regions, it may be the length of the region, but why would it be conserved between some cartridges?
+More to look into...
