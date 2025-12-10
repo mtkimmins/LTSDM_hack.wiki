@@ -6,7 +6,7 @@ Why the mismatch? Is it significant?
 
 Table 1. Four byte area between the start of S4 and R13 for each cartridge.
 |Cartridge Name|S4-R13 Byte Sequence|
-|:-:|:-:|:-:|
+|:-:|:-:|
 |The Pokey Little Puppy|00 04 F1 00|
 |The Tawny Scrawny Lion|04 F1 00 00|
 |The Saggy Baggy Elephant|04 F1 00 00|
