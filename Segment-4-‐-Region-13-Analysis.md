@@ -20,4 +20,4 @@ Table 1. Four byte area between the start of S4 and R13 for each cartridge.
 ### Conclusions
 * These bytes do not show congruence even between cartridges of the same series (ex: Puppy, Lion, Elephant).
 * No series (so far) exhibits congruence within this area
-* There is a reason that 04 F1 00 is a conserved (to be determined)
+* Due to the re-emergence of the byte-pattern, there must be a reason that 04 F1 00 is a conserved (to be determined)
