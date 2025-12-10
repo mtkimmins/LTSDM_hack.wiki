@@ -21,3 +21,4 @@ Table 1. Four byte area between the start of S4 and R13 for each cartridge.
 * These bytes do not show congruence even between cartridges of the same series (ex: Puppy, Lion, Elephant).
 * No series (so far) exhibits congruence within this area
 * Due to the re-emergence of the byte-pattern, there must be a reason that 04 F1 00 is a conserved (to be determined)
+* For consistency sake, I will not change the definition of Segment 4, but likely refer to Segment 3-4 areas by their respective Region instead.
