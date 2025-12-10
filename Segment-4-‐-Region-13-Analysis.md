@@ -16,3 +16,8 @@ Table 1. Four byte area between the start of S4 and R13 for each cartridge.
 |Mister Seahorse|0A 04 F1 00|
 |The Very Quiet Cricket|82 08 F1 00|
 |Slowly Slowly Slowly Said the Sloth|82 00 F1 00|
+
+### Conclusions
+* These bytes do not show congruence even between cartridges of the same series (ex: Puppy, Lion, Elephant).
+* No series (so far) exhibits congruence within this area
+* There is a reason that 04 F1 00 is a conserved (to be determined)
