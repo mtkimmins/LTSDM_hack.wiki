@@ -13,7 +13,6 @@ u/Phenakist has delineated the general regions of the flash chip as follows:
 >I) FF's to end of file  
 
 They also mentioned that there seems to be 12 segments of "chapters" which correlates with the carousel's 12 windows.
-Table 1. Hexadecimal addresses of data region boundaries in a p25d80sh chip. Start and End of addresses are inclusive. "xx" is not a byte type, but a placeholder for custom data unique to each cartridge.
 
 ![File Structure Diagram](https://github.com/mtkimmins/LTSDM_hack/blob/main/Images/file%20structure%20map.PNG)
 
@@ -40,6 +39,13 @@ Table 1. Hexadecimal addresses of data region boundaries in a p25d80sh chip. Sta
 
 ### Segment 4 and Region 13 Reconciliation
 Phenakist notes that 8556 bytes prior to Segment 5 is conserved among all books. However, the pointer table in Segment 1 suggests that Region 13 starts 8600 bytes prior to Segment 5. This 4-byte difference seems to be possibly deviant between books. Upon further investigation, it may seem that each region starts with a potential 4-byte address, usually ending in 00 00.
+
+The following screenshots were taken from the corresponding cartridges. They highlight the transition into Region 13 and Segment 4. The bookmarks (red highlighted squares) mark 8556 bytes from the last byte of segment 4. If we take the byte sequence of 42 01 00 00 as our anchor (as it can be noticed that all bytes after this are identical between cartridges), we see that there is a discrepancy between cartridges between where -0x8556 from the end of segment 4 lands and our sure anchor. All bookmarks are 5 bytes away from our 42 01 00 00 anchor, but the bytes within are heterogenously variable: in "The Saggy Baggy Elephant" and "Big Shark Little Shark Baby Shark" we can observe that the bytes between the bookmark and anchor are 04 F1 00 00. In "The Pokey Little Puppy" we can see that the same byte pair is present, but in a different position: 00 04 F1 00. In checking another cartridge "The Tawny Scrawny Lion," it seems that it falls in the majority camp of 04 F1 00 00. I will have to purify more .bins to find the significance of this deviation in the puppy cartridge; I do only have 1 copy of purified puppy cartridges from group F, so perhaps group M would have something different? Upon looking at the raw files of Puppy's M group dump, it seems that they all agree (1 through 5) that 00 04 F1 00 is their structure. I would side with the pointer table in Segment 1 that the start of Region 13 is where Segment 4 should begin too. It is quite a coincidence that the same bytes are conserved in some while shifted one byte in a single other cartridge... I am unsure what the 04 F1 00 00 section means, but I would put that as the last 4 bytes of Segment 3.
+![BSLSBS reg13](https://github.com/mtkimmins/LTSDM_hack/blob/main/Images/BinaryDiffs/Region-Segment-Comparison/BSLSBS-8556-highlight.PNG)
+![Elephant reg13](https://github.com/mtkimmins/LTSDM_hack/blob/main/Images/BinaryDiffs/Region-Segment-Comparison/Elephant-8556-highlight.PNG)
+![Puppy reg13](https://github.com/mtkimmins/LTSDM_hack/blob/main/Images/BinaryDiffs/Region-Segment-Comparison/Puppy-8556-highlight.PNG)
+![Lion reg13](https://github.com/mtkimmins/LTSDM_hack/blob/main/Images/BinaryDiffs/Region-Segment-Comparison/Lion-8556-highlight.PNG)
+![Puppy raw diff reg13](https://github.com/mtkimmins/LTSDM_hack/blob/main/Images/BinaryDiffs/Region-Segment-Comparison/Puppy-RAW-8556-diff.PNG)
 
 
 # Anatomy of a Blank Cartridge
