@@ -51,3 +51,6 @@ SEGMENT 4
 * First 4 bytes will be called the "PCM Address" (to differentiate it from the Segment 1 pointers). PCM would mean in this case Pulse-Code Modulation (PCM) is what I think these regions are (most likely just the first 12 regions).
 * The data following the address, ending at the PCM address (inclusive -- a guess at this point) will be the "PCM Body."
 * The rest of the data (if applicable -- only for segments 1-12) will be the "PCM Map."
+
+# G+ Eventor and audio
+In order to explore G+ Eventor (G+E), I have made "silence.wav" (silence for 30s duration) and a "sine.wav" (sine tone of 400hz for 30s duration). My aim is to import these .wav files into G+E to see what the resulting file looks like as binary.
