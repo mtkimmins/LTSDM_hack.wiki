@@ -40,6 +40,15 @@ They also mentioned that there seems to be 12 segments of "chapters" which corre
 ### Segment 4 and Region 13 Reconciliation
 Phenakist originally noted that 8556 bytes prior to the start of Segment 5 is conserved among all books ("Segment 4"). However, the pointer table in Segment 1 suggests that Region 13 starts 8552 bytes prior to Segment 5. This 4-byte difference seems to be possibly deviant between books. See [Segment 4 Region 13 Differentiation](https://github.com/mtkimmins/LTSDM_hack/wiki/Segment-4-%E2%80%90-Region-13-Analysis) for an analysis of this 4-byte area leading to the correction of Segment 4's starting address.
 
+# PCM Areas
+[PCM Breakdown for Regions 1-12 by Cartridge]()  
+[Pulse-Code Modulation (PCM)](https://en.wikipedia.org/wiki/Pulse-code_modulation) is a type of compressed audio format. Each region can be further broken down into 2-3 distinguished parts. Regions 1-12 can be divided into Address, Body, and Map. Regions 13-24 can be simply divided into Address and Body.
+### PCM Address
+This area is a 4 byte segment, the very first 4 bytes of each region. These 4 bytes actually denote the size of the PCM Body of the Region when converted into decimal. *Remember retrograde conversion of hex to decimal (42 99 = 0x9942 = 39234 bytes).*
+### PCM Body
+This is suspected to be the area where the compressed audio is (in PCM format). To decompress the audio, a map of predictive changes based on the last value is provided to help reconstruct the audio coherently.
+### PCM Map
+As far as I understand, this is a map of values that help predict the holes in the sampled audio of the Body.
 
 # Anatomy of a Blank Cartridge
 [Blank Cartridge Data Template](https://github.com/mtkimmins/LTSDM_hack/wiki/Blank-Cartridge-Data-Template)
