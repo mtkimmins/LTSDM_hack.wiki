@@ -38,7 +38,7 @@ They also mentioned that there seems to be 12 segments of "chapters" which corre
 [Table of Region References by Cartridge](https://github.com/mtkimmins/LTSDM_hack/wiki/Regions-by-Segment-1-Pointers)
 
 ### Segment 4 and Region 13 Reconciliation
-Phenakist originally noted that 8556 bytes prior to the start of Segment 5 is conserved among all books ("Segment 4"). However, the pointer table in Segment 1 suggests that Region 13 starts 8552 bytes prior to Segment 5. This 4-byte difference seems to be possibly deviant between books. Upon further investigation, it may seem that each region starts with a potential 4-byte address, usually ending in 00 00, but not always as there is no established pattern. See [Segment 4 Region 13 Differentiation](https://github.com/mtkimmins/LTSDM_hack/wiki/Segment-4-%E2%80%90-Region-13-Analysis) for an analysis of this 4-byte area leading to the correction.
+Phenakist originally noted that 8556 bytes prior to the start of Segment 5 is conserved among all books ("Segment 4"). However, the pointer table in Segment 1 suggests that Region 13 starts 8552 bytes prior to Segment 5. This 4-byte difference seems to be possibly deviant between books. See [Segment 4 Region 13 Differentiation](https://github.com/mtkimmins/LTSDM_hack/wiki/Segment-4-%E2%80%90-Region-13-Analysis) for an analysis of this 4-byte area leading to the correction of Segment 4's starting address.
 
 
 # Anatomy of a Blank Cartridge
