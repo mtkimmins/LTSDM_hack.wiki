@@ -12,6 +12,8 @@ This region is completely conserved (the same) between books.
 # Segment 3
 This area is unique to each cartridge. Within Segment 3, there are 12 Regions as per Segment 1's pointer table.
 ## Region 1
+### Data
+[XX XX XX XX]() 80 3E ...  
 ## Region 2
 ## Region 3
 ## Region 4
