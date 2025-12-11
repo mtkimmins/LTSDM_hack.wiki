@@ -11,7 +11,7 @@ Also added the byte length and conserved Region 13-24 data in the data template.
 ![seahorse](https://github.com/mtkimmins/LTSDM_hack/blob/main/Images/BinaryDiffs/Region-Segment-Comparison/Seahorse-8556-diff.png)
 ![cricket](https://github.com/mtkimmins/LTSDM_hack/blob/main/Images/BinaryDiffs/Region-Segment-Comparison/Cricket-8556-diff.png)
 
-## Region-specific observations
+# Region-specific observations
 I wonder if the first 4 bytes of each region is the length of the region. In comparing first 4 bytes to length, here is the list for Big Shark Little Shark Baby Shark (BSLSBS). I will list what the bytes look like in the data, then translate them to a number of bytes to see if it matches my count of bytes in the region. *Reminder: converting to decimal requires retrograde construction (ie: 42 88 00 00 = 0x8842 as the address).*
 |Region #|First 4 bytes (hex)|First 4 bytes (decimal)|length (bytes)|Difference (length-decimal)|Percent decimal (decimal/length)|
 |:-:|:-:|:-:|:-:|:-:|:-:|
