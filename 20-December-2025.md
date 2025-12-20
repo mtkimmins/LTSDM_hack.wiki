@@ -1,7 +1,10 @@
+### More cartridges to dump
 I have obtained three more cartridges that I can dump into this repository. A bit rusty on the procedure, so now I have codified how to dump cartridges with my projector adapter. I have to update it since the revelation of blank binary dumps suggest I clearly forgot how to dump data properly from these chips. Luckily, with the disassembled projector I bought secondary to my daughter's, I can attach jumper wires directly to the outputs of the cartridge adapter, and hook those up to the Arduino Uno and subsequently my pc. A clear advantage of this method is that I do not need to break open any cartridges to dump data. However, as of now, the procedure for cartridge dumping is incomplete; I need more time to codify the proper technique.
 
+### Transitioning to a permanent cartridge adapter
 Additionally, my scavenged projector adapter hack to dump intact cartridges may benefit from becoming a hardwired pcb instead of a spaghetti of jumpers precariously plugged into different-sized header pins. I would like to sit down and design out a pcb that would connect to an intact cartridge and my pc in a more robust way. Then I could forget about setup each time I pull it out, instead of needing to remember the circuit diagrams I drew 6+ months ago.
 
+### Baud rates and data noise
 I also had an idea to run a small research project seeing how the baud rate affects error rate. As the dump files are quite heterogenous in their differences or the lack thereof, I should take a look and see if baud rate could be increased to shorten the time it takes to dump data.
 
 ## How does baud rate impact the presence of noise in data dumps?
