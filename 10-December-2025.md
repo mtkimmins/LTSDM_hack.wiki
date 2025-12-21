@@ -1,4 +1,4 @@
-Took a look at some of the single-raw dumps like the Robert Munsch books (seahorse, cricket) and their Segment 4-Region 13 areas.  
+Took a look at some of the single-raw dumps like the Eric Carle books (seahorse, cricket) and their Segment 4-Region 13 areas.  
 Some conclusions that can be gleaned:
 * Region 13 is definitely conserved
 * All copies of the seahorse and cricket dumps agree (although not depicted) within this transitional 4-byte area.
