@@ -15,3 +15,13 @@ Dump and retain 20 separate data copies of a single cartridge of "The Pokey Litt
 ### Conclusion:
 This procedure proposal should determine to what extent the baud rate of my setup affects the noise seen while purifying serial dumps. More efficient dumps will increase the accuracy and speed of subsequent dumps.
 
+---
+<table align="center">
+<thead>
+<tr>
+<th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/11-December-2025">⟵ Older</a></th>
+<th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/Working-Developer-Log">Table of Contents</a></th>
+<th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/27-December-2025">Newer ⟶</a></th>
+</tr>
+</thead>
+</table>
