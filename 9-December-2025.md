@@ -7,3 +7,14 @@ The following screenshots were taken from the corresponding cartridges. They hig
 ![BSLSBS reg13](https://github.com/mtkimmins/LTSDM_hack/blob/main/Images/BinaryDiffs/Region-Segment-Comparison/BSLSBS-8556-highlight.PNG)
 ![Elephant reg13](https://github.com/mtkimmins/LTSDM_hack/blob/main/Images/BinaryDiffs/Region-Segment-Comparison/Elephant-8556-highlight.PNG)
 ![Puppy reg13](https://github.com/mtkimmins/LTSDM_hack/blob/main/Images/BinaryDiffs/Region-Segment-Comparison/Puppy-8556-highlight.PNG)
+
+---
+<table align="center">
+<thead>
+<tr>
+<th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/30-November-2025">⟵ Older</a></th>
+<th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/Working-Developer-Log">Table of Contents</a></th>
+<th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/10-December-2025">Newer ⟶</a></th>
+</tr>
+</thead>
+</table>
