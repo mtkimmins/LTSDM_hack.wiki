@@ -8,3 +8,14 @@ Next steps:
 * Make a sine wave G+ file of 1 second
 * Find a way to translate the data produced by G+ to binary and look at it in ImHex.
 * Make a sine wave G+ file of 10 seconds and analyze the difference in time makes on data.
+
+---
+<table align="center">
+<thead>
+<tr>
+<th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/29-November-2025">⟵ Older</a></th>
+<th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/Working-Developer-Log">Table of Contents</a></th>
+<th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/9-December-2025">Newer ⟶</a></th>
+</tr>
+</thead>
+</table>
