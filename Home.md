@@ -17,3 +17,4 @@ Welcome to the Little Tikes Story Dream Machine Hack wiki!
 ### **Other Supporting Applications**
 * [PureBin](https://github.com/mtkimmins/LTSDM_hack/wiki/PureBin)
 * [TailSnap](https://github.com/mtkimmins/LTSDM_hack/wiki/TailSnap)
+* [RePulse](https://github.com/mtkimmins/LTSDM_hack/wiki/RePulse)
