@@ -12,3 +12,14 @@ After a while of smashing different buttons, nothing seems to alter the sine wav
 ![Simulation - Wall of Bears](https://github.com/mtkimmins/LTSDM_hack/blob/main/Images/GPlus-Exploration/G%2BEventor-simulation-interface.PNG)
 
 There is a collection of samples within the G+ Eventor directory that functionally can play music and seems to control a series of lights. I can access some mode called "Emulation" that does not seem to produce any file -- perhaps because I do not have the intended hardware plugged in to my PC...
+
+---
+<table align="center">
+<thead>
+<tr>
+<th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/10-December-2025">⟵ Older</a></th>
+<th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/Working-Developer-Log">Table of Contents</a></th>
+<th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/20-December-2025">Newer ⟶</a></th>
+</tr>
+</thead>
+</table>
