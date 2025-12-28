@@ -3,3 +3,14 @@ Additionally, I have not forgotten the LTSDM, though its been quite some time si
 I am a bit scared of the mutations though. Their frequency and existence makes me question the integrity of custom data that I choose to upload to the chip. Will it also be corrupted? How can I prevent distortion of data I send? On my list to investigate.  
 Further, I have had difficulties finding this repo on search engines, so I will investigate ways to make it more searchable/noticeable.  
 I anticipate I will have more time to work on this project (ironically) during the Christmas break before another semester of school, but I will poke and prod until then.
+
+---
+<table align="center">
+<thead>
+<tr>
+<th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/6-July-2025">⟵ Older</a></th>
+<th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/Working-Developer-Log">Table of Contents</a></th>
+<th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/20-October-2025">Newer ⟶</a></th>
+</tr>
+</thead>
+</table>
