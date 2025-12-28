@@ -10,3 +10,14 @@ The comparison of these distal tables between regions 1 and 3 of BSLSBS show tha
 ![terminal tables region 1-3](https://github.com/mtkimmins/LTSDM_hack/blob/main/Images/BinaryDiffs/GS-Region-Analysis/region%201-3%20terminal%20alignment%20BSLSBS.PNG)
 
 I think the next step is to figure out how to decompress the audio. I have bashed my head against vgmstream for 2 hours now with no success (just announces that it failed to open even with various alterations to the .bin file, including a .txth, different versions of vgmstream, using the online version, dragging the file onto the .exe, and using the command line directly). In searching, I came across another community that uses the same chips, but for [Furbies](https://github.com/Jeija/bluefluff/blob/master/doc/generalplus.md). I'll investigate that community for possible help.
+
+---
+<table align="center">
+<thead>
+<tr>
+<th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/20-November-2025">⟵ Older</a></th>
+<th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/Working-Developer-Log">Table of Contents</a></th>
+<th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/30-November-2025">Newer ⟶</a></th>
+</tr>
+</thead>
+</table>
