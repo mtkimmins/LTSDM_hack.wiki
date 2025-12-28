@@ -117,3 +117,14 @@ Possible unique pointers from seg1 table
 [04EF24]
 [055FBA]
 [067ECC]
+
+---
+<table align="center">
+<thead>
+<tr>
+<th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/15-November-2025">⟵ Older</a></th>
+<th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/Working-Developer-Log">Table of Contents</a></th>
+<th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/17-November-2025">Newer ⟶</a></th>
+</tr>
+</thead>
+</table>
