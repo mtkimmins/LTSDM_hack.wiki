@@ -1,18 +1,16 @@
 [LINK TO CODEBASE](https://github.com/mtkimmins/LTSDM_hack/tree/main/RePulse)
 
 ### **Keywords**
-* Dump = a singular instance of data scraped from a particular cartridge chip.
-* Mutation = a difference in byte data between one or more dumps of the same cartridge.
+* Pulse-Code Modulation (PCM) = A type of audio encoding that translates physical pressure waves to a digital format stored in computers
 
 ___
 
 ### **Purpose**
-It was difficult to identify significant data during initial analysis of cartridge data dumps.
-Repeated data dumps of the same cartridges revealed variance in binary, suggesting faulty data.
-Data required to be cleaned to accurately represent what was on the flash chip.
-Manually consolidating over 5.2 million bytes per cartridge copy consumed a large amount of time.
-From initial hand-consolidation, it was revealed that most variances were several small chunks of mutations unique to 1 of 5 dumps sorted through.
-PureBin was created to automate the consolidative cleaning of isolated mutations.
+Regions 1 - 12 seemed to reflect ADPCM format.
+Audacity did not reveal audio from importing the raw binary file.
+The GeneralPlus Eventor application is not well documented. Thus encoding and decoding is neither confirmed to be done by this program, nor is it clear as to how (if even possible).
+Perhaps encoding a custom PCM could reveal a way forward toward custom audio.
+
 
 ### **How it Works**
-PureBin allows the automatic consolidation of binary into a democratically agreed upon "gold standard" from 5 successive dump copies of a single instance of a cartridge. It takes an input of 5 .bin files of 1MB in length. It outputs a new .bin file correcting all the isolated mutations varying in ONLY 1 of the dumps analyzed. Other mutations that varied in 2+ dumps analyzes were flagged and the cleaning process abandoned.
+RePulse theoretically allows the import of unique regions of binary (Regions 1 - 12) to be converted into audio, and vice versa. This encoding/decoding process will be integral to the customization of LTSDM narratives.
