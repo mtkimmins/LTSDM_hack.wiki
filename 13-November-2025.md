@@ -34,3 +34,14 @@ Here is an unverified suggestion from Gemini correlating the events with the .bi
 
 ### **Update**:
 Gemini has incorrectly identified "section 3" pointer table (segment 1) I had fed it as Big Shark Little Shark Baby Shark (it was actually Saggy Baggy Elephant). This casts some doubt onto the nature of segment 1. I will manually follow the "pointers" to validate Gemini's general theory.
+
+---
+<table align="center">
+<thead>
+<tr>
+<th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/6-November-2025">⟵ Older</a></th>
+<th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/Working-Developer-Log">Table of Contents</a></th>
+<th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/14-November-2025">Newer ⟶</a></th>
+</tr>
+</thead>
+</table>
