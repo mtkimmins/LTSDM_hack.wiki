@@ -12,3 +12,14 @@ Address (Offset) | Data (Example) | Description & Function
 [Table End] | CA 23 00 00 | Table Terminator / Next Offset (Constant). In all four samples, the 4 bytes immediately after the variable-length table are CA 23 00 00. This is a 32-bit, little-endian value of 0x000023CA (9162). This is a crucial structural marker that likely points to the next block of data.  
 
 Looks like the next step is to follow the pointers... I will take a gold-standard .bin and break down the unique area. It seems that the header does indeed identify the address of the unique zone (0x4EE8).
+
+---
+<table align="center">
+<thead>
+<tr>
+<th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/4-November-2025">⟵ Older</a></th>
+<th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/Working-Developer-Log">Table of Contents</a></th>
+<th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/13-November-2025">Newer ⟶</a></th>
+</tr>
+</thead>
+</table>
