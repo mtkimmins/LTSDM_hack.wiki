@@ -55,3 +55,14 @@ SEGMENT 4
 
 # G+ Eventor and audio
 In order to explore G+ Eventor (G+E), I have made "silence.wav" (silence for 30s duration) and a "sine.wav" (sine tone of 400hz for 30s duration). My aim is to import these .wav files into G+E to see what the resulting file looks like as binary and perform a thorough exploration of the application in these devlogs. Those files are now uploaded on the github under a new section "/G+EventorPCMAreas".
+
+---
+<table align="center">
+<thead>
+<tr>
+<th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/9-December-2025">⟵ Older</a></th>
+<th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/Working-Developer-Log">Table of Contents</a></th>
+<th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/11-December-2025">Newer ⟶</a></th>
+</tr>
+</thead>
+</table>
