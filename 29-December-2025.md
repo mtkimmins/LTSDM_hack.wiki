@@ -11,6 +11,7 @@ The full assessment is saved in documents under db_analysis.md. It seems that th
 ### Stating the Little Details
 I believe one of my assumptions is that there are no cartridge-specific data to worry about. The below picture seems to confirm this assumption, as the separate democratic consolidation of two physical copies of the same narrative were diffed against each other. They are identical, no changes between them.
 ![](https://github.com/mtkimmins/LTSDM_hack/tree/main/Images/BinaryDiffs/GoldStandardComparisons/gold_standard_diff_match.png)
+
 ---
 <table align="center">
 <thead>
