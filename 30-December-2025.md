@@ -7,3 +7,14 @@ I can "read" these addresses without having to "decode" anything. A counter-argu
 
 ### Ghidra and G+ Eventor
 I had an idea to perhaps return to Ghidra for the breakdown of G+ Eventor app. I don't know if this would even work, but another attempt pathway on my list is to see if I can tear the app apart with Ghidra and see if I can find the proprietary PCM compression method. If this works, I could use that method to decompress the audio into something audible. A likely outcome from this would be coding a custom application apart from G+ Eventor that is specifically for manufacturing custom narratives.
+
+---
+<table align="center">
+<thead>
+<tr>
+<th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/29-December-2025">⟵ Older</a></th>
+<th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/Working-Developer-Log">Table of Contents</a></th>
+<th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/-December-2025">Newer ⟶</a></th>
+</tr>
+</thead>
+</table>
