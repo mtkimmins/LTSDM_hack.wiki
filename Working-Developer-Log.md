@@ -1,5 +1,6 @@
 # 2025
 ## December
+[30 December 2025](https://github.com/mtkimmins/LTSDM_hack/wiki/30-December-2025)  
 [29 December 2025](https://github.com/mtkimmins/LTSDM_hack/wiki/29-December-2025)  
 [27 December 2025](https://github.com/mtkimmins/LTSDM_hack/wiki/27-December-2025)  
 [20 December 2025](https://github.com/mtkimmins/LTSDM_hack/wiki/20-December-2025)  
