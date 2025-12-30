@@ -18,7 +18,7 @@ I believe one of my assumptions is that there are no cartridge-specific data to 
 <tr>
 <th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/27-December-2025">⟵ Older</a></th>
 <th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/Working-Developer-Log">Table of Contents</a></th>
-<th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/-December-2025">Newer ⟶</a></th>
+<th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/30-December-2025">Newer ⟶</a></th>
 </tr>
 </thead>
 </table>
