@@ -8,6 +8,9 @@ A few months back, I had stumbled upon the tool "Dr. Binary" which seems like a 
 #### Dr. Binary's Assessment
 The full assessment is saved in documents under db_analysis.md. It seems that there seems to be 12 audio and potentially 14 control regions (for LED and carousel motor). I am unsure if this would make sense. I saved it in case it contains anything relevant later.
 
+### Stating the Little Details
+I believe one of my assumptions is that there are no cartridge-specific data to worry about. The below picture seems to confirm this assumption, as the separate democratic consolidation of two physical copies of the same narrative were diffed against each other. They are identical, no changes between them.
+![](https://github.com/mtkimmins/LTSDM_hack/tree/main/Images/BinaryDiffs/GoldStandardComparisons/gold_standard_diff_match.png)
 ---
 <table align="center">
 <thead>
