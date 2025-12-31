@@ -3,6 +3,7 @@ Had a thought the other day about the state of high-entropy shown by the cartrid
 * Segment 1 shows 4-byte pointers that cleanly correlate with unique/conserved edges.
 * Each region starts with a 4-byte "length" label of its corresponding region.
 * I was going to mention that the existence of conserved regions would suggest the lack of encryption, however, the argument could be made that identical regions encrypted the same way would still be conserved (I suppose it depends on the encryption...).
+
 I can "read" these addresses without having to "decode" anything. A counter-argument could be that only certain sections of the data are encrypted while some regions are kept unencrypted as keys or metadata for the encrypted portion of the data. I do not know enough about encryption to identify what standard practice is, or what is actually possible; These are just thoughts of a layperson speculating the ethereal realm of cryptography.
 
 ### Ghidra and G+ Eventor
