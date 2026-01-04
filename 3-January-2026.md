@@ -18,8 +18,9 @@ I am taking it slow and hand-labeling segments and regions in several supposed "
 
 
 ### Discoveries
-**Segment 2.1 and Segment 2.2:** According to the pointer table of Segment 1, it seems that Segment 2 should be split into two areas. I will have to correct my representation of the data in the Wiki.
-**Size Hypothesis:** It seems that each segment or region starts with stating a 4-byte "length" or size of that corresponding segment/region. In Regions, this initial size marks the end of the sampling and the beginning of the delta table (to be confirmed).
+* **Segment 2.1 and Segment 2.2:** According to the pointer table of Segment 1, it seems that Segment 2 should be split into two areas. I will have to correct my representation of the data in the Wiki.
+* **Size Hypothesis:** It seems that each segment or region starts with stating a 4-byte "length" or size of that corresponding segment/region. In Regions, this initial size marks the end of the sampling and the beginning of the delta table (to be confirmed).
+* **Delta Table Hypothesis:** It seems that each region ends with some sort of low-entropy table.
 
 ---
 <table align="center">
