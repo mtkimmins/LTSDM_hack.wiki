@@ -14,6 +14,7 @@ I am taking it slow and hand-labeling segments and regions in several supposed "
 * TawnyLion = [22 8E 01 00]
 * BSLSBS Region 1 is 0x4EE8 (like all Region 1s), but 0x4EE8 + 0x8842 does not get to the end of the region. Instead, it ends at a low-entropy table-looking data structure.
 * In the context of ADPCM audio, this table may be the storage of the deltas between samples. I would just have to know what the sampling algorithm would be in order to decompress the audio. At least, this is my current understanding of ADPCM...
+* Additionally, it looks like a conserved piece between, not just cartridges, but regions is the two bytes [80 3E] immediately following the region's "size" (4-bytes). [80 3E] = 16000, which could be a sample rate? That would explain the cohesiveness between regions... however, it seems that its also consistently showing up in all 24 regions. For a second there, I had a suspicion that Regions 1-12 were the audio (the unique areas), and Regions 13-24 were the lights and motor (the conserved ones) -- but that itself seems inconsistent as lights would be unique, not conserved. Perhaps these "delta tables" I found are actually light commands? That's a lot for light commands per Region...
 
 
 ### Discoveries
