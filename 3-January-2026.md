@@ -7,9 +7,18 @@ I am taking it slow and hand-labeling segments and regions in several supposed "
 * The second of these pointers seems to point to a random place in Segment 2, but it also looks like a pointer (XX XX 00 00).
 * When you look at the first 4 bytes of each of these sub-regions, they seem to be the "size" of that sub-region. For example in BSLSBS, the two mystery pointers are [6C 00 00 00] and [3A 24 00 00]. Between all cartridges, these are constant address pointers. When you go to address 0x6C (the start of sub-region 1, you can see a 4-byte length of [CA 23 00 00]. The second sub-region address (0x243A) also starts with a 4-byte length of [AA 2A 00 00]. 0x6C plus 0x23CA = 0x2436 (4 bytes shy of the second sub-region). 0x243A + 0x2AAA = 0x4EE4 (4 bytes shy of Region 1). This would seem like these two starting 4-bytes are the number of bytes the computer must read next (this would exclude the length of the length-specifier bytes).
 
+### Region 1 Beginning
+* It looks like it starts with a pointer or "length" indicator
+* BSLSBS = [42 88 00 00] (this series are shorter than the original three cartridges, so this is plausibly the size)
+* SaggyElephant = [72 02 01 00]
+* TawnyLion = [22 8E 01 00]
+* BSLSBS Region 1 is 0x4EE8 (like all Region 1s), but 0x4EE8 + 0x8842 does not get to the end of the region. Instead, it ends at a low-entropy table-looking data structure.
+* In the context of ADPCM audio, this table may be the storage of the deltas between samples. I would just have to know what the sampling algorithm would be in order to decompress the audio. At least, this is my current understanding of ADPCM...
+
+
 ### Discoveries
 **Segment 2.1 and Segment 2.2:** According to the pointer table of Segment 1, it seems that Segment 2 should be split into two areas. I will have to correct my representation of the data in the Wiki.
-**Size Hypothesis:** It seems that each segment or region starts with stating a 4-byte "length" or size of that corresponding segment/region.
+**Size Hypothesis:** It seems that each segment or region starts with stating a 4-byte "length" or size of that corresponding segment/region. In Regions, this initial size marks the end of the sampling and the beginning of the delta table (to be confirmed).
 
 ---
 <table align="center">
