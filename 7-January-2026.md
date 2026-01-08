@@ -6,7 +6,7 @@ I am certainly not even close to a novice at Ghidra, let alone an expert. Someth
 <table align="center">
 <thead>
 <tr>
-<th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/3-January-2025">⟵ Older</a></th>
+<th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/3-January-2026">⟵ Older</a></th>
 <th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/Working-Developer-Log">Table of Contents</a></th>
 <th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/-January-2026">Newer ⟶</a></th>
 </tr>
