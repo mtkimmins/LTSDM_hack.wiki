@@ -8,7 +8,6 @@
 ### **Developer Documents (For Makers)**
 * [Methods & Processes](https://github.com/mtkimmins/LTSDM_hack/wiki/Methods-&-Processes)
 * [Hardware & Tools](https://github.com/mtkimmins/LTSDM_hack/wiki/Hardware-&-Tools)
-
 * [File Structure Analysis](https://github.com/mtkimmins/LTSDM_hack/wiki/File-Structure-Analysis)
 * [Technical Specifications](https://github.com/mtkimmins/LTSDM_hack/wiki/Technical-Specifications)
 
