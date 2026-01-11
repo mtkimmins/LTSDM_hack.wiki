@@ -6,9 +6,11 @@
 * [Getting Started Guide](https://github.com/mtkimmins/LTSDM_hack/wiki/Getting-Started-Guide)
 
 ### **Developer Documents (For Makers)**
+* [Methods & Processes](https://github.com/mtkimmins/LTSDM_hack/wiki/Methods-&-Processes)
 * [Hardware & Tools](https://github.com/mtkimmins/LTSDM_hack/wiki/Hardware-&-Tools)
-* [Technical Specifications](https://github.com/mtkimmins/LTSDM_hack/wiki/Technical-Specifications)
+
 * [File Structure Analysis](https://github.com/mtkimmins/LTSDM_hack/wiki/File-Structure-Analysis)
+* [Technical Specifications](https://github.com/mtkimmins/LTSDM_hack/wiki/Technical-Specifications)
 
 ### **Project Management**
 * [Project Roadmap](https://github.com/mtkimmins/LTSDM_hack/wiki/Project-Roadmap)
