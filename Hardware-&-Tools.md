@@ -14,6 +14,7 @@
 - VSCode
 - ImHex
 - Arduino IDE
+- Dr. Binary
 
 **List of informational resources consulted:**
 - ChatGPT conversation: https://chatgpt.com/share/6816df7a-c218-8006-b5d9-1f564e48376b
