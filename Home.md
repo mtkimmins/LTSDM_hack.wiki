@@ -5,7 +5,7 @@ Welcome to the Little Tikes Story Dream Machine Hack wiki!
 * [Getting Started Guide](https://github.com/mtkimmins/LTSDM_hack/wiki/Getting-Started-Guide)
 
 ### **Developer Documents (For Makers)**
-* [Methods & Processes](https://github.com/mtkimmins/LTSDM_hack/wiki/Methods-&-Processes)
+* [Disassembly Guide](https://github.com/mtkimmins/LTSDM_hack/wiki/Disassembly-Guide)
 * [Hardware & Tools](https://github.com/mtkimmins/LTSDM_hack/wiki/Hardware-&-Tools)
 * [File Structure Analysis](https://github.com/mtkimmins/LTSDM_hack/wiki/File-Structure-Analysis)
 * [Technical Specifications](https://github.com/mtkimmins/LTSDM_hack/wiki/Technical-Specifications)
