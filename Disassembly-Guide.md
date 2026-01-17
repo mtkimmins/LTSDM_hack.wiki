@@ -9,6 +9,9 @@ There is a top casing, a bottom casing, an external adhesive label, a plastic ca
 
 Images of the parts can be found [HERE](https://github.com/mtkimmins/LTSDM_hack/tree/main/Images/CartridgeDissassembly).
 
+### Required Tools
+
+
 ### How to Open a Cartridge
 1) Remove the external adhesive sticker with a heat gun, covering the film window with electrical tape to protect the film reel. Removing, breaking, or cutting the sticker along the "spine" (as if a book) of the cartridge is necessary as there are two parts to the plastic enclosure. Follow the seam along the sides of the cartridge to roughly score the spine.
 2) On the front face of the cartridge (where the sticker label used to be), mark the pegs in the four corners of the cartridge, careful to avoid the chip, carousel, and film.
