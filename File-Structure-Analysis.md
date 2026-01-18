@@ -24,12 +24,14 @@ Cartridge data has been collected in binary. Bytes are written in 4-byte chunks 
 **Table 1. General stratification of cartridge data by segment. Addresses are reported in hexadecimal.**
 |Arbitrary Designation|Address Start|Address End (inclusive)|Size (bytes)|Description|
 |:-:|:-:|:-:|:-:|:-:|
-|Segment 1|0x0|0x6F|112|This is a highly variable region with a few conserved markers. This is always the initial pattern to these cartridges. The pattern suggests that there are 4-byte addresses repeated here. In conversing with Gemini, it seems that these may make up a pointer-table. The first pointer seems to be always 0x4EE8 and the other 23 pointers are ascending and unique. In total, this will generate 12 unique regions and 12 conservative regions.|
-|Segment 2|0x70|0x4EE7|20088|This region is completely conserved (validated).|
+|Segment 1|0x0|0x6B|112|This is a highly variable region with a few conserved markers. This is always the initial pattern to these cartridges. The pattern suggests that there are 4-byte addresses repeated here. In conversing with Gemini, it seems that these may make up a pointer-table. The first pointer seems to be always 0x4EE8 and the other 23 pointers are ascending and unique. In total, this will generate 12 unique regions and 12 conservative regions.|
+|Segment 2|0x6C|0x4EE7|20088|This area is completely conserved (validated). It is further split into Segments 2.1 and 2.2 as per the pointer table in Segment 1.|
+|Segment 2.1|0x6C|0x2439|9166|This region is completely conserved.|
+|Segment 2.2|0x243A|0x4EE7|10926|This region is completely conserved.|
 |Segment 3|0x4EE8|*variable*|*variable*|Unique data segment.|
 |Segment 4|*variable*|*Variable*|8552|This is the last significant data chunk. It is completely conserved (validated).|
 |Segment 5|*variable*|0xFFF7F|*variable*|This is purely empty space. It takes up a decent amount of the chip.|
-|Segment 6|0xFFF80|0xFFF8F|12|This is the last line of data unique to each book "series" (ie: Puppy, Elephant, and Lion).|
+|Segment 6|0xFFF80|0xFFF8F|12|This is the last line of data unique to each book "series" (ie: Puppy, Elephant, and Lion are one trio "series").|
 |Segment 7|0xFFF90|0xFFFFF|128|This is the last segment. It is simply empty space.|
 
 ### Cartridge Segment Specifications
