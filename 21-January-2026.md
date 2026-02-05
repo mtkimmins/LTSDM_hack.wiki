@@ -47,7 +47,7 @@ Reformatting of the wiki and the codebase. I will keep this research here in the
 <tr>
 <th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/17-January-2026">⟵ Older</a></th>
 <th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/Working-Developer-Log">Table of Contents</a></th>
-<th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/-January-2026">Newer ⟶</a></th>
+<th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/5-February-2026">Newer ⟶</a></th>
 </tr>
 </thead>
 </table>
