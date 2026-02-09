@@ -5,7 +5,7 @@ I have found that each region starts with a pointer that defines the size of the
 <tr>
 <th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/21-January-2026">⟵ Older</a></th>
 <th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/Working-Developer-Log">Table of Contents</a></th>
-<th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/-January-2026">Newer ⟶</a></th>
+<th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/8-February-2026">Newer ⟶</a></th>
 </tr>
 </thead>
 </table>
