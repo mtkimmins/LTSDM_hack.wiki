@@ -1,6 +1,14 @@
+### Terminal Tables for Regions 1-12
 John K has also found evidence that the lights alone are encoded in the terminal tables of Regions 1-12. This leaves out motor control, however, it may be unnecessary due to possible motor events automatically trigger upon the completion of a Region. This would account for the final motor rotation after film slide 12 has been played.
 
-Luckily, I have my trusty "preliminary_data.md" from last year that at least has Big Shark Little Shark Baby Shark's events hand coded in a table format. Unfortunately, I also have to incorporate colour change gradients, so this may be a bit more complicated than just listing colours -- although tagging these rapid gradient transitions of colour with "[]" is what I will do for now. It is also important to note that the lights turn completely off for each transition between slides. It seems there is certainly evidence that the length of the hex data is proportional to the amount of time each film frame plays. I wonder if there is a light hex, then a "duration" hex for each light, then defaulting to no light (hypothesis A). Another hypothesis could be that each light is triggered and a "wait duration" is specified to change the light to a particular colour (hypothesis B). If hypothesis A is true, we should see variability in these table endings (let the light time out and default to "turn off"). If hypothesis B is true, each table ending should be consistent (all should end with a "turn off" signal).
+### Extrapolation of Events to Lights Data
+Luckily, I have my trusty "preliminary_data.md" from last year that at least has Big Shark Little Shark Baby Shark's events hand coded in a table format. Unfortunately, I also have to incorporate colour change gradients, so this may be a bit more complicated than just listing colours -- although tagging these rapid gradient transitions of colour with "[]" is what I will do for now. It is also important to note that the lights turn completely off for each transition between slides. It seems there is certainly evidence that the length of the hex data is proportional to the amount of time each film frame plays. 
+
+### Light Encoding Hypotheses
+I wonder if there is a light hex, then a "duration" hex for each light, then defaulting to no light (hypothesis A). Another hypothesis could be that each light is triggered and a "wait duration" is specified to change the light to a particular colour (hypothesis B). If hypothesis A is true, we should see variability in these table endings (let the light time out and default to "turn off", hex should end on the last colour displayed). If hypothesis B is true, each table ending should be consistent (all tables should end with a "turn off" signal).
+
+### Residuals
+Next items to discover are colour correlations with hex, determining conserved and unique ranges of hex between tables, identify colours from the beginning of the tables that start with the same colour.
 
 ### BSLSBS Light Table Correlations
 |Table Region (#)|Hexadecimal|Light events (#)|Colours [gradient]|Length of Time (sec)|
