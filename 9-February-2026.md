@@ -1,6 +1,6 @@
 John K has also found evidence that the lights alone are encoded in the terminal tables of Regions 1-12. This leaves out motor control, however, it may be unnecessary due to possible motor events automatically trigger upon the completion of a Region. This would account for the final motor rotation after film slide 12 has been played.
 
-Luckily, I have my trusty "preliminary_data.md" from last year that at least has Big Shark Little Shark Baby Shark's events hand coded in a table format. Unfortunately, I also have to incorporate colour change gradients, so this may be a bit more complicated than just listing colours -- although tagging these rapid gradient transitions of colour with "[]" is what I will do for now. It is also important to note that the lights turn completely off for each transition between slides.
+Luckily, I have my trusty "preliminary_data.md" from last year that at least has Big Shark Little Shark Baby Shark's events hand coded in a table format. Unfortunately, I also have to incorporate colour change gradients, so this may be a bit more complicated than just listing colours -- although tagging these rapid gradient transitions of colour with "[]" is what I will do for now. It is also important to note that the lights turn completely off for each transition between slides. It seems there is certainly evidence that the length of the hex data is proportional to the amount of time each film frame plays.
 
 ### BSLSBS Light Table Correlations
 |Table Region (#)|Hexadecimal|Light events (#)|Colours [gradient]|Length of Time (sec)|
