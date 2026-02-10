@@ -26,6 +26,41 @@ Next items to discover are colour correlations with hex, determining conserved a
 |11|04 F0 00 08 81 1D 82 21 08 81 3B 82 42 08 81 58 82 63 08 81 76 82 84 08 81 93 82 A5 08 81 B1 82 C6 08 81 CE 82 E7 08 81 E4 82 FF 0C 80 02 81 E3 82 FC 0C 80 0A 81 E1 82 F4 0C 80 12 81 DF 82 EC 0C 80 1A 81 DD 82 E4 0C 80 22 81 DB 82 DC 0C 80 2A 81 D9 82 D4 0C 80 32 81 D8 82 CC 0C 80 3A 81 D6 82 C4 0C 80 42 81 D4 82 BC 0C 80 4A 81 D2 82 B4 0C 80 52 81 D0 82 AC 0C 80 5A 81 CE 82 A4 0C 80 61 81 CC 82 9D 0C 80 69 81 CB 82 95 0C 80 71 81 C9 82 8D 0C 80 79 81 C7 82 85 0C 80 81 81 C5 82 7D 0C 80 89 81 C3 82 75 0C 80 91 81 C1 82 6D 0C 80 99 81 BF 82 65 0C 80 A1 81 BE 82 5D 0C 80 A9 81 BC 82 55 0C 80 B1 81 BA 82 4D 0C 80 B9 81 B8 82 45 0C 80 C0 81 B6 82 3E 0C 80 C8 81 B4 82 36 0C 80 D0 81 B2 82 2E 0C 80 D8 81 B1 82 26 0C 80 E0 81 AF 82 1E 0C 80 E8 81 AD 82 16 0C 80 F0 81 AB 82 0E 0C 80 F8 81 A9 82 06 0C 80 FF 81 A8 82 00 08 81 A1 82 09 08 81 8A 82 2C 08 81 73 82 50 08 81 5B 82 73 08 81 44 82 97 08 81 2C 82 BA 08 81 15 82 DE 08 81 00 82 FF 08 81 08 82 F6 08 81 25 82 D9 08 81 41 82 BD 08 81 5E 82 A0 08 81 7A 82 84 08 81 97 82 67 08 81 B3 82 4B 08 81 D0 82 2E 08 81 ED 82 11 08 81 FF 82 00 08 80 EF 81 EF 08 80 CE 81 CE 08 80 AE 81 AE 08 80 8D 81 8D 08 80 6D 81 6D 08 80 4D 81 4D 08 80 2C 81 2C 08 80 0C 81 0C 04 F1 00 00|5|cyan, yellow, [purple, pink], yellow|9|
 |12|04 F0 00 04 82 20 04 82 41 04 82 62 04 82 83 04 82 A4 04 82 C5 04 82 E6 04 82 FF 04 81 13 04 81 38 04 81 5C 04 81 81 04 81 A5 04 81 CA 04 81 E4 04 81 D0 04 81 A3 04 81 75 04 81 47 04 81 1A 04 81 00 08 80 1A 81 1A 08 80 43 81 43 08 80 6C 81 6C 08 80 95 81 95 08 80 BE 81 BE 08 80 E7 81 E7 08 80 FF 81 FF 08 80 E2 81 E2 08 80 C2 81 C2 08 80 A1 81 A1 08 80 81 81 81 08 80 60 81 60 08 80 40 81 40 08 80 1F 81 1F 08 80 00 81 00 04 82 FD 04 82 E9 04 82 D4 04 82 C0 04 82 AB 04 82 97 04 82 82 04 82 6E 04 82 59 04 82 45 04 82 30 04 82 1C 04 82 07 04 F1 00 00|5|blue, cyan, blue, [white, blue]|7|
 
+### Starting/Ending Colour Analysis
+Region 1, 3, and 5 tables all start with blue. 
+All three start with the same opening: 04 F0 00 04 82 (check against mismatch region tables)
+
+#### Region 1
+In region 1 table, it seems that 1-byte hex values are separated by 04 82 (13 unique values) until a certain point where they are separated by 04 81 instead, still with 1-byte interludes (54 unique values). It seems, judging from the next delineator change, that all hex values actually come *after* the delineator. Later, 0C 80 becomes the separator, and the in-between bytes extend to 5-byte values (7 unique values). A random sequence of: FF 81 FF 82 00. Then the delineator changes again to 08 80 with 3-byte hex (12 unique values). It ends with 0C 80 08 81 08 F1 00 00
+All endings are different, lending evidence to hypothesis A (see above).
+It is also important to note that each Region differs between the lengths of each delineation pattern, so they do not align nicely.
+
+#### Region 3
+In region 3 table, it also seems that 1-byte hex values are separated by 04 82 (10 unique values). Change to 04 80 with 1-byte interludes (35 unique values). Change to 04 81 with 1-byte interludes (8 unique values). Then 0C 80 with 5-byte interludes (10 unique values). Then 04 82 with 1-byte interludes (9 unique values). Then 08 80 with 3-byte interludes (8 unique values). Then ending in 0C 80 02 82 02 F1 00.
+
+### Region 5
+In region 5 table, it also starts with a separator of 04 82 with a 1-byte interlude (5 unique values). Then 04 81 with 1-byte interludes (14 unique values). Then 08 80 with 3-byte interludes (26 unique values). Then 04 80 with a 1-byte interlude (23 unique values). Then 04 82 with 1-byte interludes (10 unique values). Then ending in: 04 F1 00.
+
+## Conclusions
+* 04 F0 00 is what each table starts with (I checked Region 2 and Region 4 to corroborate).
+* [04 82 XX] is the repeating pattern for blue? (all three regions start with this pattern, albeit to differing degrees).
+* [04 81 XX] is the repeating pattern for cyan? (Regions 1 and 5 transition to this second).
+* [0C 80 XX XX XX XX XX] is the repeating pattern for... ?blue? (this in region 1 should be 04 82 XX for blue again...that breaks this hypothesis of repeated patterns encoding colour)
+* [FF XX] x2?
+* [08 80 XX XX XX] is... cyan?
+* [0C 80 XX XX XX XX XX] is... ?yellow?
+* Region 1 had 5 colour changes (visually), and possibly 5, 6, or 7 transitions.
+* Region 3 had 6 colour changes (visually), and 6 or 7 transitions.
+* Region 5 had 4 colour changes (visually), and 5 transitions.
+* Regions vary by ending repeats (two with 0C 80 subunits, one with 04 82 subunits). Visually, these regions end in yellow, pink, and blue respectively. The blue aligns in Region 5, but not in any other regions. This suggests that these subunits alone do not constitute colour.
+* Perhaps the number of repeats correlates with number of milliseconds it shows...
+
+## Outstanding Questions
+* Why do they interlude values vary between repeats?
+* Why are interludes repeated? What is the significance of the number of interlude copies?
+* What is the significance of each delineator keeping in mind they do not correlate with colour.
+
+
 <table align="center">
 <thead>
 <tr>
