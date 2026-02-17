@@ -8,7 +8,24 @@ File size was calculated using [this calculator](https://www.colincrawley.com/au
 * Sample rate = 16khz
 * Bit depth = 1-bit
 * Channels = mono
-Titrating the time to 15.5 MiB under uncompressed WAV, I can get to 2 hours 15 minutes (135 minutes). Prima facie, this looks really impressive. However, logically, this makes little sense -- so I am assuming I did it wrong. From previous analyses of byte length, ~10 minute capacity is much different than 135 minutes, over 10x the last prediction. Of course, we have omitted the light tables, which would proportionally reduce the space for each segment 3 region.
+Titrating the time to 15.5 MiB under uncompressed WAV, I can get to 2 hours 15 minutes (135 minutes). Prima facie, this looks really impressive. However, logically, this makes little sense -- so I am assuming I did it wrong. From previous analyses of byte length, ~10 minute capacity is much different than 135 minutes, over 10x the last prediction. 
+### Accounting for Light Tables
+Of course, we have omitted the light tables, which would proportionally reduce the space for each segment 3 region. We can estimate the amount of space the light tables will occupy by taking the ratio between the lengths of the payload and table for each region 1-12. Based on BSLSBS regions, these are the percentage of space each region dedicates to light tables (in kiB).
+* 0.320312/34.39 = 0.00931410293 = 1%
+* 0.138672/7.64 = 0.01815078534 = 2%
+* 0.298828/23.04 = 0.01296996527 = 1%
+* 0.363281/23.22 = 0.01564517657 = 2%
+* 0.285156/18.53 = 0.01538888289 = 2%
+* 0.482422/18.96 = 0.02544419831 = 3%
+* 0.294922/13.66 = 0.02159019033 = 2%
+* 0.232422/13.83 = 0.01680563991 = 2%
+* 0.21875/11.20 = 0.01953125 = 2%
+* 1.09/28.21 = 0.03863878057 = 4%
+* 0.398438/16.85 = 0.0236461721 = 2%
+* 0.179688/13.58 = 0.01323181148 = 1%
+It is observable that the amount of light information is not proportional to the audio payload length of each corresponding region. This is validated when one thinks about the light intensity of Big Shark Little Shark Baby Shark -- as it rapidly changes colours during some regions. This would be a moderate estimate, I think. The average percent would be 2%. This uses the assumption that each region will have the same amount of light commands throughout the entire cartridge.
+15.5591430664 MiB * 0.98 = 15.2479602051 MiB.
+This new estimate would still suggest that the maximum length of a book with average amounts of light commands could be 2 hours, 13 minutes. I am still unconvinced. I will have to make a more precise estimate later.
 
 
 
