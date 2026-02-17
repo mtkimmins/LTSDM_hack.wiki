@@ -33,7 +33,22 @@ This new estimate would still suggest that the maximum length of a book with ave
 ### Understanding Encoding
 I feel a great weight lifted now that John K has made an encoder. However, it has become increasingly apparent to me that such a jump of progress has largely left me behind. My understanding of the intricacies of the project has become shadowed by my ignorance, and I feel like my potential to contribute meaningfully to this project has diminished because of it. At the present moment, I do not understand how the encoding works. Historically, I believe this feeling of insurmountability has often acted like a deterrant when pursuing ideas such as this -- this would normally be curtains. Contrarily, I aim to surpass this hurdle of understanding by picking apart the encoder in a way that I understand at the required pace. I resolve to take as long as it takes. Such a task feels quite daunting, and my mind immediately defaults to "you are way out of your league." Perhaps true at this moment, but I want to restore my ability to make meaningful contribution to this project. So, my current aim is to reliably reconstruct the concept of what John K has done in python scripts of my own.
 
+### First Steps -- Attack Plan
+Alrighty, so in order to understand this, I will have to stratify the process as granularly as I can right now, then slowly dissolve each piece further until all is known. Right now, I know that data goes into an equation, and different-shaped data comes out and is stored on the P25D80SH. When played, I assume the algorithm in question reverses these encoding steps and plays it over a speaker. First things to do is validate this pathway and define some of the items described. I will document my understanding within this new [Knowledge Base](https://github.com/mtkimmins/LTSDM_hack/wiki/define) page in the wiki.
 
+#### "Data goes into..."
+It seems that pulse-code modulation data are the datatype converted by the algorithm as explained by John Kelly in [his repo](https://github.com/John-K/a1800_codec/blob/main/Codec.md). Files of type .WAV are wrappers (or established patterns) for representing PCM data. WAV files may also have other regions, like "metadata," but WAV readers must at least read the cannonical three regions aforementioned. ChatGPT describes a WAV file as a RIFF container. Additionally, its explanation highlights that the assumptions of WAV structure for compression includes being **mono** and **16-bit PCM**.
+
+#### "Data comes out..."
+It seems that there is a filetype of .a18, which is the representation of our compressed data. Each region 1-12 is essentially an .a18 file plus a trailing light instruction set.
+
+#### "...Algorithm..."
+It seems that this is a series of conversions that the data undergoes. As illustrated by John K, the encoding pipeline is as follows:
+> PCM → Analysis Filter → Gain Encode → Bit Allocation → Subframe Encode → Bitstream Pack  
+Similarly, the decoding process is simply the reverse. "PCM" is the .WAV file format of sound that remains uncompressed. The "Bitstream Pack" is the data as we see in the dumped .bin files.
+
+### Film Creation
+The creation of custom film seems to be quite a mystery to me. I am unsure what approach would be effective, but it has crossed my mind to use transparencies. My father suggested perhaps the use of transparencies in a normal printer, and just ink-print the small images. However, I am unsure if this is even a thing. Something to catalogue and look into nonetheless.
 
 
 <table align="center">
