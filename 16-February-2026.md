@@ -30,6 +30,9 @@ It is observable that the amount of light information is not proportional to the
 15.5591430664 MiB * 0.98 = 15.2479602051 MiB.  
 This new estimate would still suggest that the maximum length of a book with average amounts of light commands could be 2 hours, 13 minutes. I am still unconvinced. I will have to make a more precise estimate later.
 
+### Understanding Encoding
+I feel a great weight lifted now that John K has made an encoder. However, it has become increasingly apparent to me that such a jomp of progress has largely left me behind. My understanding of the intricacies of the project has become shadowed by my ignorance, and I feel like my potential to contribute meaningfully to this project has diminished because of it. At the present moment, I do not understand how the encoding works. Historically, I believe this feeling of insurmountability has often acted like a deterrant when pursuing ideas such as this. Contrarily, I aim to surpass this hurdle of understanding by picking apart the encoder in a way that I understand. Such a task feels quite daunting, and my mind immediately defaults to "you are way out of your league." Perhaps true at this moment, but I want to restore my ability to make meaningful contribution to this project. So, my current aim is to reliably reconstruct the concept of what John K has done in python scripts of my own.
+
 
 
 
