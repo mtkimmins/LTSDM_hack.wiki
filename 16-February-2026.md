@@ -8,6 +8,7 @@ File size was calculated using [this calculator](https://www.colincrawley.com/au
 * Sample rate = 16khz
 * Bit depth = 1-bit
 * Channels = mono
+
 Titrating the time to 15.5 MiB under uncompressed WAV, I can get to 2 hours 15 minutes (135 minutes). Prima facie, this looks really impressive. However, logically, this makes little sense -- so I am assuming I did it wrong. From previous analyses of byte length, ~10 minute capacity is much different than 135 minutes, over 10x the last prediction. 
 ### Accounting for Light Tables
 Of course, we have omitted the light tables, which would proportionally reduce the space for each segment 3 region. We can estimate the amount of space the light tables will occupy by taking the ratio between the lengths of the payload and table for each region 1-12. Based on BSLSBS regions, these are the percentage of space each region dedicates to light tables (in kiB).
