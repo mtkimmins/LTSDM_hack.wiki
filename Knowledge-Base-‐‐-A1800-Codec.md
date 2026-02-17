@@ -1,4 +1,3 @@
-# Knowledge Base -- A1800 Codec
 The aim of this page is to help explain complex concepts used in this project complete will illustrations.
 For a technical reference of the audio compression steps, please refer to [John K's a1800 repository](https://github.com/John-K/a1800_codec/blob/main/Codec.md); This knowledge base is to compliment the information therein.
 
