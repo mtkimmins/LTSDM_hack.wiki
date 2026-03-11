@@ -56,7 +56,7 @@ The creation of custom film seems to be quite a mystery to me. I am unsure what 
 <tr>
 <th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/9-February-2026">⟵ Older</a></th>
 <th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/Working-Developer-Log">Table of Contents</a></th>
-<th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/-February-2026">Newer ⟶</a></th>
+<th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/10-March-2026">Newer ⟶</a></th>
 </tr>
 </thead>
 </table>
