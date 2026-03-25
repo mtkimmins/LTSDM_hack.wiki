@@ -1,6 +1,6 @@
 # Segment 1
 **Address Range:** 0x0 - 0x6F (112 bytes long)
-The hyperlinked chunks of data are sockets for pointer addresses. The addresses are read backward, so a hypothetical 4-byte chunk of "98 54 76 01" would be address 0x1765498, while "0C 24 00 00" would be address 0x240C. The start to Segment 3 is always in the same position, and is the "E8 4E 00 00" socket seen below. The byte at position 3 also is unique to each book.
+The hyperlinked chunks of data are sockets for pointer addresses. The addresses are read backward (little endian), so a hypothetical 4-byte chunk of "98 54 76 01" would be address 0x1765498, while "0C 24 00 00" would be address 0x240C. The start to Segment 3 is always in the same position, and is the "E8 4E 00 00" socket seen below. The byte at position 3 also is unique to each book.
 ### Data
 [1A 00] [XX]() 00 6C 00 00 00 [3A 24 00 00] [E8 4E 00 00] [XX XX XX XX]() [XX XX XX XX]() [XX XX XX XX]() [XX XX XX XX]() [XX XX XX XX]() [XX XX XX XX]() [XX XX XX XX]() [XX XX XX XX]() [XX XX XX XX]() [XX XX XX XX]() [XX XX XX XX]() [XX XX XX XX]() [XX XX XX XX]() [XX XX XX XX]() [XX XX XX XX]() [XX XX XX XX]() [XX XX XX XX]() [XX XX XX XX]() [XX XX XX XX]() [XX XX XX XX]() [XX XX XX XX]() [XX XX XX XX]() [XX XX XX XX]() CA 23 00 00
 
