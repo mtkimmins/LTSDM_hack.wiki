@@ -95,7 +95,7 @@ This is a blank segment that is completely empty of data. Its a padding placehol
 FF FF FF ... FF
 
 # Segment 6
-**Address Range:** 0xFFF80 - 0xFFF8F (12 bytes in length)
+**Address Range:** 0xFFF80 - 0xFFF8F (16 bytes in length)
 This is a 16-byte segment that is unique to each "series" of books. This is confirmed by looking at Segment 6 between the original 3, the shark family set, and one of the Eric Carle sets.
 ### Data
 *variable*
