@@ -31,7 +31,7 @@ Cartridge data has been collected in binary. Bytes are written in 4-byte chunks 
 |Segment 3|0x4EE8|*variable*|*variable*|Unique data segment.|
 |Segment 4|*variable*|*Variable*|8552|This is the last significant data chunk. It is completely conserved (validated).|
 |Segment 5|*variable*|0xFFF7F|*variable*|This is purely empty space. It takes up a decent amount of the chip.|
-|Segment 6|0xFFF80|0xFFF8F|12|This is the last line of data unique to each book "series" (ie: Puppy, Elephant, and Lion are one trio "series").|
+|Segment 6|0xFFF80|0xFFF8F|16|This is the last line of data unique to each book "series" (ie: Puppy, Elephant, and Lion are one trio "series").|
 |Segment 7|0xFFF90|0xFFFFF|128|This is the last segment. It is simply empty space.|
 
 ### Cartridge Segment Specifications
