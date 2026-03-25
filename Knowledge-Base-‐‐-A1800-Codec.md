@@ -11,7 +11,7 @@ This project started with uncovering what these chips contained -- the data inst
 Essentially, there are 12 frames for each cartridge, and each frame's audio is represented within the chip in a compressed audio format so more information can fit on the chip. Each frame's instructions to the projector is referred to as a "Region" in this repository. The process of compressing and decompressing audio data happens through the "A1800 Codec" -- a series of steps taken to shrink the data without losing its meaning.  
 Each Region is made up of bytes that represent variables and audio data. The structure of a Region is the .a18 file format along with a trailing representation of the light sequences to be played alongside the audio. For decompressing audio, we are only interested in this intial .a18 section of data. Each of these sections starts with four bytes that represent the length of the audio compression (Image 1: "42 88 00 00") . Followed, are two bytes denoting the bitrate (Image 1: "80 3E" or translated, "16000").The remainder of data is the compressed audio as a result of the A1800 codec "audio squisher."
 ##### Image 1. The beginning of Region 1 (first frame) of Big Shark Little Shark Baby Shark.
-![[https://github.com/mtkimmins/LTSDM_hack/blob/main/Images/knowledge-base/BSLSBS-initial-region1.PNG]]
+[[https://github.com/mtkimmins/LTSDM_hack/blob/main/Images/knowledge-base/BSLSBS-initial-region1.PNG]]
 
 ### Framing
 
