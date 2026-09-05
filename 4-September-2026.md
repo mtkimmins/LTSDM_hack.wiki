@@ -28,6 +28,10 @@ To make things more intricate, we can notice that each subband has its own huffm
 This blank first tree poses a question:
 >Why is the first tree blank?
 
+If there are 14 Huffman Trees for 14 subbands (as indicated at 16kHz), then the first subband is always blank…
+
+Oh! This is because we hard-code the initial value for subband 0 in the first 5 bits of the bitstream! This makes sense now.
+
 
 ---
 <table align="center">
