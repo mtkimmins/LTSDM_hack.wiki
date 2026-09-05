@@ -23,9 +23,37 @@ We look at Subband 1’s Node 2. We see Node 2 has values of [5,6].
 
 Because our bit is 0, we choose the left-side value of 5.
 
-This 5 becomes our next node to look at, and we move along with processing the next bit in the stream. Our next bit is 0 again.
+This 5 becomes our next node to look at, and we move along with processing the next bit in the stream. 
 
+Our next bit is 0 again.
 
+We go to Subband 1’s Node 5, which its values are [11,-12]. Because this Node’s array contains a negative number there is a possibility that we may stop. However, since our bit is 0, we carry on with the left-side value, Node 11.
+
+Our next bit is 1.
+
+We go to Subband’s Node 11 (from last bit) and we see that Node 11’s value is [0,13].
+
+Since our bit is 1, we choose the right-side value, or the second value, which is 13.
+
+Our next bit is 0.
+
+We go to Subband 1’s Huffman Tree to Node 13 (from last bit) and see we get a value of [-3,-14]. Since both of the options are negative, we know that we will reach Subband 1’s energy difference (delta) from Subband 0’s value.
+
+Since our bit is 0, our delta is -3. We translate this negative into a positive, which is 3. This is the difference between Subband 0 and Subband 1.
+
+To calculate the actual subband’s value, we use the following equation:
+
+$$
+S_1=S_0+\delta-12
+$$
+
+So, filling in the variables, we know $S_0=3$, and $\delta=3$. The full equation is:
+
+$$
+S_1=3+3-12=-6 
+$$
+
+I will have to verify if this Subband can have a negative value gain… that does not make sense to me…
 
 
 ---
