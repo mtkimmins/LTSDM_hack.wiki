@@ -25,7 +25,7 @@ If `node_n`'s value (whether `0` -- the first item, or `1` -- the second item) i
 
 What’re the chances that each button leading to its Huffman table. I will try to diff them together. Lemme write works water) and I’m not
 
-To make things more intricate, we can notice that each subband has its own huffman tree split in groups of 23 nodes. We can also notice that the first group is blank with `[0,0]`s. This means that the real first subband huffman code starts at the 23rd index/node of `GAIN_HUFFMAN_TREE`. There are 14 subbands or groups represented here. See [a1800_huffman.md] (https://github.com/mtkimmins/LTSDM_hack/blob/main/a1800_huffman.md) for chart of each group.
+To make things more intricate, we can notice that each subband has its own huffman tree split in groups of 23 nodes. We can also notice that the first group is blank with `[0,0]`s. This means that the real first subband huffman code starts at the 23rd index/node of `GAIN_HUFFMAN_TREE`. There are 14 subbands or groups represented here. See [a1800_huffman.md](https://github.com/mtkimmins/LTSDM_hack/blob/main/a1800_huffman.md) for chart of each group.
 
 
 ---
