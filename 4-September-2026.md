@@ -23,25 +23,7 @@ node_n = [value_when_bit_is_0, value_when_bit_is_1]
 
 If `node_n`'s value (whether `0` -- the first item, or `1` -- the second item) is negative, then we've arrived at the *difference* we must take from our previous subband's value to get the current subband's value.
 
-To make things more intricate, we can notice that each subband has its own huffman tree split in groups of 23 nodes. We can also notice that the first group is blank with `[0,0]`s. This means that the real first subband huffman code starts at the 23rd index/node of `GAIN_HUFFMAN_TREE`. There are 14 subbands or groups represented here.
-
-**Huffman Trees from [tables.rs](https://github.com/John-K/a1800_codec/blob/main/src/tables.rs))**
-|Group (#)|Line (#)|Huffman Tree|
-|:-:|:-:|:-:|
-|1|49-71|=BLANK=|
-|2|72-94||
-|3|95-||
-|4||
-|5||
-|6||
-|7||
-|8||
-|9||
-|10||
-|11||
-|12||
-|13||
-|14||
+To make things more intricate, we can notice that each subband has its own huffman tree split in groups of 23 nodes. We can also notice that the first group is blank with `[0,0]`s. This means that the real first subband huffman code starts at the 23rd index/node of `GAIN_HUFFMAN_TREE`. There are 14 subbands or groups represented here. See [a1800_huffman.md] (https://github.com/mtkimmins/LTSDM_hack/blob/main/a1800_huffman.md) for chart of each group.
 
 
 ---
