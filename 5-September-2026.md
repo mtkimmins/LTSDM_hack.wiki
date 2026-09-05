@@ -9,6 +9,24 @@ So, for Subband 1 (the second Subband) we will walk the tree.
 
 First bit to process is 1.
 
+We start at Subband 1’s Huffman portion of the tree, at its relative node 0.
+
+We see Subband 1’s Node 0 has the values of [1,2].
+
+Since our bit is 1, we choose the right-side value, or rather 2.
+
+This new value 2 becomes the node number we start looking with the next bit.
+
+Our next bit is 0.
+
+We look at Subband 1’s Node 2. We see Node 2 has values of [5,6].
+
+Because our bit is 0, we choose the left-side value of 5.
+
+This 5 becomes our next node to look at, and we move along with processing the next bit in the stream. Our next bit is 0 again.
+
+
+
 
 ---
 <table align="center">
