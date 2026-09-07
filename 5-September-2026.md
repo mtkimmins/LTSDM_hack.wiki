@@ -59,7 +59,7 @@ I will have to verify if this Subband can have a negative value gain… that doe
 
 However, assuming we walked the tree correctly, our first Huffman Code for Subband 1’s delta was 10010.
 
-For the next Subband, we would start with the next bit in the bitstream, 1 (from 1100010…)
+For the next Subband, we would start with the next bit in the bitstream, 1 (from 1100010…).
 
 ---
 <table align="center">
