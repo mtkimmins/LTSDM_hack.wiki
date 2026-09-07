@@ -40,6 +40,7 @@ Where
 ```
 ## Representation
 I have just discovered mermaid diagrams. They're not perfect, but they work decently well for what I'm trying to convey. I am currently translating `GAIN_HUFFMAN_TREE` from John-K's [tables.rs](https://github.com/John-K/a1800_codec/blob/main/src/tables.rs) into more human-readable Huffman Graphs (see [a1800_fuffman.md](https://github.com/mtkimmins/LTSDM_hack/blob/main/a1800_huffman.md)).
+
 ---
 <table align="center">
 <thead>
