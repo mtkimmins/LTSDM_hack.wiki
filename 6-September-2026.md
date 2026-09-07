@@ -43,6 +43,10 @@ Where
 ## Representation
 I have just discovered mermaid diagrams. They're not perfect, but they work decently well for what I'm trying to convey. I am currently translating `GAIN_HUFFMAN_TREE` from John-K's [tables.rs](https://github.com/John-K/a1800_codec/blob/main/src/tables.rs) into more human-readable Huffman Graphs (see [a1800_fuffman.md](https://github.com/mtkimmins/LTSDM_hack/blob/main/a1800_huffman.md)).
 
+## Cause of Crashes
+I have a hypothesis that the reason the projector crashes is due to a compute that is out-of-range somewhere along the line of decoding the a1800 audio frame.
+Preliminarily, I had fed the identified bad frame and all the good frames above into Claude with references to this repo and John-K's `a1800_codec` repo in hopes to find an obvious pattern to its crash etiology.
+
 ---
 <table align="center">
 <thead>
