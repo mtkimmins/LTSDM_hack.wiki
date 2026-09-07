@@ -1,4 +1,5 @@
-## Lasst night I had Claude make a frame validator to see if the huffman code bumps the data of a frame of `.a18` audio (40 bytes) out-of-bounds. I ran it with verified dump binary and the crashing culprit. Both exhibited crash statuses, so I am now back to the drawing board trying to figure this out -- the frame validator does not work right now.
+## Disproving the Frame Validator Functioning
+Last night I had Claude make a frame validator to see if the huffman code bumps the data of a frame of `.a18` audio (40 bytes) out-of-bounds. I ran it with verified dump binary and the crashing culprit. Both exhibited crash statuses, so I am now back to the drawing board trying to figure this out -- the frame validator does not work right now.
 
 ---
 <table align="center">
