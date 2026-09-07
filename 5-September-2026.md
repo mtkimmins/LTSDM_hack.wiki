@@ -3,7 +3,9 @@ So we know our first subband (Subband 0) is the value of 3.
 Then we run the rest of the bitstream through the Huffman tree until we find 13 more subbands from the previous subband value. We will not know how long each Huffman code will be, so we cannot determine how many bits it will take until we stop for the next step.
 
 The remaining bits of the bitstream is thus:
+```
 100 10110001 01101001 00000100 10101001 00110010 00001111 11100100 00100110 11010001 11010110 01000001 11010100 01011010 10011000 01010010 00111111 01110110 01110110 01000110 01000010 10110000 00110110 01010010 01000011 11101011 10110110 00000111 11011010 10100011 00100001 00011000 11010111 10001111 01111100 00000111 11100010 10001011 00101011 10001010
+```
 
 So, for Subband 1 (the second Subband) we will walk the tree.
 
@@ -37,11 +39,11 @@ Since our bit is 1, we choose the right-side value, or the second value, which i
 
 Our next bit is 0.
 
-We go to Subband 1’s Huffman Tree to Node 13 (from last bit) and see we get a value of [-3,-14]. Since both of the options are negative, we know that we will reach Subband 1’s energy difference (delta) from Subband 0’s value.
+We go to Subband 1’s Huffman Tree to Node 13 (from last bit) and see we get a value of [-3,-14]. Since both of the options are negative, we know that we will reach Subband 1’s energy difference (delta, or $\delta$) from Subband 0’s value.
 
 Since our bit is 0, our delta is -3. We translate this negative into a positive, which is 3. This is the difference between Subband 0 and Subband 1.
 
-To calculate the actual subband’s value, we use the following equation:
+To calculate the actual subband’s value, we use the following equation as shown in John-K's `codec.md`:
 
 $$
 S_1=S_0+\delta-12
