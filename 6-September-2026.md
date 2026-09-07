@@ -1,11 +1,11 @@
 ## Establishing Conventions
 While working on the Huffman decoding I realized that I had forgotten where I got this bitstream from. I will add it here for ease of copying, but also put a copy in `.txt` format to hold for reference. My naming convention will be the following:
 
-$xxxx-r#f#s$
+$xxxx-rnfns$
 Where 
 * $xxxx$ is a 4-character abbreviation of the `.bin` this a1800 codec frame was derived from;
-* $r#$ is the region number that it appeared in the aforementioned abbreviation;
-* $f#$ is the frame number from the Region aforementioned;
+* $rn$ is the $n^{th}$ region number that it appeared in the aforementioned abbreviation;
+* $fn$ is the $n^{th}$ frame number from the Region aforementioned;
 * $s$ is the state of the frame, whether its verified to work on the physical projector ($w$), or it crashes on the physical projector ($c$).
 
 
