@@ -38,3 +38,14 @@ Where
 ```binary
 00100101101001011111111000001100011111001101100000101010110001100000100111000000111100101000011000100000101110000111111000001110100100000011101100001011011110001010111001010110101000000101101100101111000010101100100010011011111010000100100100000000000000001111011100000101011011000111100000111101000000011010111010010100
 ```
+## Representation
+I have just discovered mermaid diagrams. They're not perfect, but they work decently well for what I'm trying to convey. I am currently translating `GAIN_HUFFMAN_TREE` from John-K's [tables.rs](https://github.com/John-K/a1800_codec/blob/main/src/tables.rs) into more human-readable Huffman Graphs (see [a1800_fuffman.md](https://github.com/mtkimmins/LTSDM_hack/blob/main/a1800_huffman.md)).
+---
+<table align="center">
+<thead>
+<tr>
+<th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/4-September-2026">⟵ Older</a></th>
+<th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/Working-Developer-Log">Table of Contents</a></th>
+<th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/-September-2026">Newer ⟶</a></th>
+</tr>
+</thead>
