@@ -7,6 +7,6 @@ Last night I had Claude make a frame validator to see if the huffman code bumps 
 <tr>
 <th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/6-September-2026">⟵ Older</a></th>
 <th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/Working-Developer-Log">Table of Contents</a></th>
-<th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/-September-2026">Newer ⟶</a></th>
+<th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/19-September-2026">Newer ⟶</a></th>
 </tr>
 </thead>
