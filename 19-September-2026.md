@@ -1,3 +1,4 @@
+# TL;DR: We made the first custom audio run error-free.
 ## Reintegrating the Royalty-Free Music (`rfm-r1-whole.bin`)
 I had taken `sine-test-mvp.bin` and had inserted the entirety of `rfm.a18` as Region 1 with a blank light table. The rest of the Regions were `00`s, so just noise.
 
@@ -28,6 +29,20 @@ IT WORKS!
 It plays a 2ms noise snippet that sounds like a "spit", then turns the carousel to the next frame. The next frame (all the way until Region 12) then plays the exact same thing. This will make it much easier to debug custom audio!
 It is now saved in `data/models/confirmed-mvps/` as `compact-testing-base.bin`.
 
+
+## Success Using the Compact Template and the Royalty Free Music
+I have actually found success in playing the entire 2 minute royalty-free music audio on the compact template. I think all the errors I've encountered was due to my human error when manually patching multiple Regions together. Once simplified to Region 1 recursively, it seems to play without any errors.
+
+[HERE is a video of the successful royalty-free music test](https://youtube.com/shorts/TV7kt29SLCY?feature=share)
+
+I must try this with the ratadon story I made with Qwen-TTS... IT ALSO WORKS!!!
+I have run the world's first custom audio story on the LTSDM!
+
+[HERE is a video of the successful custom story one of my kids told me once at the playground](https://youtu.be/TxU2IYq_FqY)
+
+**Presenting: Ratadon Goes to the Shops**
+
+My kid told me this story at a playground one day. I typed up the script from what I could remember, then used Qwen-TTS to make an audio file of the reading of the script. I then used Audacity to standardize that audio into a mono 16khz 16-bit-signed `.WAV` file. I then used John-K's a1800_codec to encode that standardized `.WAV` file into an `.a18` file. I inserted the `.a18` into Region 1 of the compact template we just made here, and it runs without errors!
 
 ---
 <table align="center">
