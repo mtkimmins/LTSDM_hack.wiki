@@ -44,6 +44,9 @@ I have run the world's first custom audio story on the LTSDM!
 
 My kid told me this story at a playground one day. I typed up the script from what I could remember, then used Qwen-TTS to make an audio file of the reading of the script. I then used Audacity to standardize that audio into a mono 16khz 16-bit-signed `.WAV` file. I then used John-K's a1800_codec to encode that standardized `.WAV` file into an `.a18` file. I inserted the `.a18` into Region 1 of the compact template we just made here, and it runs without errors!
 
+### A Caveat
+The compact template restricts the uploading of audio to one Region, thus there is less dynamics between slides. However, I would note that this success directly suggests that multi-slide audio will be just fine as the redirects for all other slides also work for the single-region audio. I am confident that the manual construction of multi-slide data has consistently introduced random human error. I think I can code a small compiler that will take several encoded pieces and arrange them properly in a functional data payload.
+
 ---
 <table align="center">
 <thead>
