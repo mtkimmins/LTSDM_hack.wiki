@@ -24,7 +24,7 @@ This should produce behaviour that plays the same snippet and lights for 12 fram
 IT WORKS!
 
 It plays a 2ms noise snippet that sounds like a "spit", then turns the carousel to the next frame. The next frame (all the way until Region 12) then plays the exact same thing. This will make it much easier to debug custom audio!
-It is now saved in data/models/confirmed-mvps/ as `compact-testing-base.bin`.
+It is now saved in `data/models/confirmed-mvps/` as `compact-testing-base.bin`.
 
 
 ---
