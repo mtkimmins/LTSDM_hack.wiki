@@ -9,7 +9,9 @@ $$
 $$
 So we can assume that there are 4124 frames of audio, and each of them are the right size (40 bytes).
 
-I also noticed that `rfm-r1-whole.bin` eventually produces a light flicker, suggesting there is an error calculating lengths and colliding into light tables.
+In order to verify encoding, I have used John-K's a1800_codec (as a python script in `/scripts/a1800_codec_tool.py`) to round-trip the `.WAV` to `.a18` back to `.WAV`. It does play like normal, so the encoding is not what is making the distorted audio. We even know that a previous attempt had played the royalty-free music for ~10 seconds before it crashed on the bass drop. I must have introduced a data error when manually patching `rfm-r1-whole.bin` together.
+
+I also noticed that `rfm-r1-whole.bin` eventually produces a light flicker at the end, suggesting there is an error calculating lengths and colliding into light tables.
 
 Another test I could do (to expedite testing) is to reroute Regions 2-12 to Region 1, and then blank the rest out.
 
