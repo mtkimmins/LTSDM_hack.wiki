@@ -15,6 +15,6 @@ I have also measured some of the film dimensions (and need a few more). I will u
 <tr>
 <th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/19-September-2026">⟵ Older</a></th>
 <th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/Working-Developer-Log">Table of Contents</a></th>
-<th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/-September-2026">Newer ⟶</a></th>
+<th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/30-September-2026">Newer ⟶</a></th>
 </tr>
 </thead>
