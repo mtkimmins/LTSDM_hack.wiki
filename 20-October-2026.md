@@ -8,6 +8,8 @@ Here is a rough sketch of what I envision the data compiler to look like, and ho
 - add a Compile button
 - procedures for compiling empty frames
 - Play the audio in standardized pcm
+- add a horizontal scroll to the light maker so a single light unit is accessible anywhere. This could mean that it’s divided into individual cells you could group and highlight. Still need a way to represent audio positioning to calibrate lights.
+- what happens if I put more light time than audio?
 
 ---
 <table align="center">
