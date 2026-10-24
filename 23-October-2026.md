@@ -1,6 +1,8 @@
 ## Iteration 6 of the Compiler
 ![](https://github.com/mtkimmins/LTSDM_hack/blob/main/data/devlog/images/compiler6.png)
 
+## Web Element Division
+![](https://github.com/mtkimmins/LTSDM_hack/blob/main/data/devlog/images/element-div.png)
 ---
 <table align="center">
 <thead>
