@@ -24,6 +24,7 @@ I am trying to think of every detail that *should* be included in the applicatio
 
 The past two months, I've been working on a clinical tool for school. This side-project has taught me that definition phase of project management is integral -- the project *will* fail without it. It will burn bright for a minute, and then silently fizzle out due to confusion and ignorance.
 
+
 ---
 <table align="center">
 <thead>
