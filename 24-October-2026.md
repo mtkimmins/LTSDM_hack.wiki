@@ -31,6 +31,6 @@ The past two months, I've been working on a clinical tool for school. This side-
 <tr>
 <th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/23-October-2026">⟵ Older</a></th>
 <th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/Working-Developer-Log">Table of Contents</a></th>
-<th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/-October-2026">Newer ⟶</a></th>
+<th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/25-October-2026">Newer ⟶</a></th>
 </tr>
 </thead>
