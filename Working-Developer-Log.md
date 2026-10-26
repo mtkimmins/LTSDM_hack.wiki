@@ -1,5 +1,6 @@
 # 2026
 ## October
+[26 October 2026](https://github.com/mtkimmins/LTSDM_hack/wiki/26-October-2026)  
 [25 October 2026](https://github.com/mtkimmins/LTSDM_hack/wiki/25-October-2026)  
 [24 October 2026](https://github.com/mtkimmins/LTSDM_hack/wiki/24-October-2026)  
 [23 October 2026](https://github.com/mtkimmins/LTSDM_hack/wiki/23-October-2026)  
