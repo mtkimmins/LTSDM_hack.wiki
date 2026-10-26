@@ -7,6 +7,9 @@ There is something called *Web Assembly* that seems to compile Rust code (and C 
 
 I hope to create this app so parents have an easy time of getting on the internet, uploading their desired audio, and editing right in the browser. No downloads required. I also want to have this all work client-side so I don’t have to run a vulnerable server, and so the user’s information is protected as it will never leave their computer, so no chance of personal data being stolen or viewed without the user’s consent.
 
+## Function Planning
+Another instance of lack of planning: I’ve really slowed down when it comes to wiring up the functionality due to lack of knowledge. I need to plan my intentions so I can focus on implementation instead of wondering what to do.
+
 —-
 <table align="center">
 <thead>
