@@ -1,10 +1,18 @@
 ## Pseudocode for Buttons
 ### Upload button
-First click = opens file selector accepting audio formats (wav, ogg, mp3, mp4,) and one file only. Once selected, take metadata (length, name, format, size) and pass to `row2-1` and change button text to “Reset audio”. Convert using ffmpeg to 16-bit signed mono WAV. Take metadata (size) and pass to `row2-1`. Convert using a1800 codec to `.a18`. Gather metadata (size, header length, payload length) and send to `row2-1`.
+Status = no file selected yet
+1. opens file selector accepting audio formats (wav, ogg, mp3, mp4,) and one file only. 
+2. Once selected, take metadata (length, name, format, size) and pass to `row2-1`
+3. Once file selected, change button text to “change audio”. 
+4. Convert using ffmpeg to 16-bit signed mono WAV. 
+5. Take metadata (size) and pass to `row2-1`. 
+6. Convert using a1800 codec to `.a18`. 
+7. Gather metadata (size, header length, payload length) and send to `row2-1`.
 
-Second+ click, none previously selected = same as First click
+Status = file already selected
+1. Flash warning, are you sure? Data will be erased.
+2. Same as above
 
-Second click, file already selected = change file. Change button to “reset audio”. Rest is same as First click afterwards
 
 
 
