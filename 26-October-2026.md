@@ -22,6 +22,7 @@ Buttons to consider adding:
 * Load Project
 * Load Images from .SVG
 
+Upon reflection, the simple *cut and assign* method for making light sequences is quite limited. Not that I am going to focus on that now, but I need to sit down and really work through the UX of building a lights sequence and what is desired.
 
 ---
 <table align="center">
