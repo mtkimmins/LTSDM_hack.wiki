@@ -10,7 +10,7 @@ I hope to create this app so parents have an easy time of getting on the interne
 ## Function Planning
 Another instance of lack of planning: I’ve really slowed down when it comes to wiring up the functionality due to lack of knowledge. I need to plan my intentions so I can focus on implementation instead of wondering what to do.
 
-—-
+---
 <table align="center">
 <thead>
 <tr>
