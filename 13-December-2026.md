@@ -15,7 +15,7 @@ I should also check to see if the light table for Poky Puppy is not initially fi
 Anyway, we can play custom audio. It’s now just a matter of “how much *can* we put on the chip?” It’s not the 20-30 minutes like we previously predicted.
 
 ---
-<table align="center”>
+<table align="center">
 <thead>
 <tr>
 <th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/6-December-2026">⟵ Older</a></th>
