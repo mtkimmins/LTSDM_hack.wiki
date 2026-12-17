@@ -22,6 +22,6 @@ For all of these products, I will take pictures and upload them along with test 
 <tr>
 <th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/13-December-2026">⟵ Older</a></th>
 <th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/Working-Developer-Log">Table of Contents</a></th>
-<th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/-December-2026">Newer ⟶</a></th>
+<th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/16-December-2026">Newer ⟶</a></th>
 </tr>
 </thead>
