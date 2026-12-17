@@ -23,7 +23,7 @@ I retrieved my transparency film print test from Staples. Turnaround was 3 days.
 <table align="center">
 <thead>
 <tr>
-<th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/13-December-2026">⟵ Older</a></th>
+<th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/15-December-2026">⟵ Older</a></th>
 <th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/Working-Developer-Log">Table of Contents</a></th>
 <th><a href="https://github.com/mtkimmins/LTSDM_hack/wiki/16-December-2026">Newer ⟶</a></th>
 </tr>
